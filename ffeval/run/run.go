@@ -94,9 +94,9 @@ type jsonDiag struct {
 	Message string `json:"message"`
 }
 
-// parseAnalysisJSON reads one or more JSON objects, skipping the "# package"
+// ParseAnalysisJSON reads one or more JSON objects, skipping the "# package"
 // lines that go vet prints between them.
-func parseAnalysisJSON(tool string, data []byte) ([]Warning, error) {
+func ParseAnalysisJSON(tool string, data []byte) ([]Warning, error) {
 	var buf bytes.Buffer
 	sc := bufio.NewScanner(bytes.NewReader(data))
 	sc.Buffer(make([]byte, 1<<20), 1<<26)

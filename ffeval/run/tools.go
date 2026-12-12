@@ -22,7 +22,7 @@ func (t FfcheckTool) Run(dir string, patterns ...string) ([]Warning, error) {
 	if err != nil && len(out) == 0 {
 		return nil, fmt.Errorf("ffcheck: %v: %s", err, stderr)
 	}
-	return parseAnalysisJSON("ffcheck", out)
+	return ParseAnalysisJSON("ffcheck", out)
 }
 
 // GoVetTool runs go vet with its default analyzers.
@@ -41,7 +41,7 @@ func (GoVetTool) Run(dir string, patterns ...string) ([]Warning, error) {
 	if err != nil {
 		return nil, fmt.Errorf("go vet: %v: %s", err, stderr)
 	}
-	return parseAnalysisJSON("go vet", stderr)
+	return ParseAnalysisJSON("go vet", stderr)
 }
 
 // GosecTool runs gosec with its default rules.
