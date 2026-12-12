@@ -1,0 +1,41 @@
+package fixes
+
+import (
+	"runtime"
+	"unsafe"
+
+	"github.com/ebitengine/purego"
+)
+
+type desc struct{ title *[8]byte }
+
+var strlen func(*desc) uintptr
+
+//ffcheck:retains
+var setCallback func(p *int)
+
+func init() {
+	purego.RegisterFunc(&strlen, 0)
+	purego.RegisterFunc(&setCallback, 0)
+}
+
+func nested() {
+	d := &desc{title: &[8]byte{'g'}}
+	var pinner runtime.Pinner
+	pinner.Pin(d.title)
+	defer pinner.Unpin()
+	strlen(d) // want `FFI001`
+}
+
+func retained() {
+	x := new(int)
+	var pinner runtime.Pinner // unpin when native code no longer uses the pointer
+	pinner.Pin(x)
+	setCallback(x) // want `FFI002`
+}
+
+func stored(fn uintptr) {
+	var v int
+	// want `FFI003`
+	purego.SyscallN(fn, uintptr(unsafe.Pointer(&v)))
+}

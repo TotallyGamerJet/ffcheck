@@ -1,0 +1,85 @@
+package main
+
+import (
+	"encoding/csv"
+	"encoding/json"
+	"flag"
+	"fmt"
+	"os"
+	"path/filepath"
+	"strconv"
+
+	"ffcheck/ffeval/run"
+	"ffcheck/ffeval/suite"
+)
+
+func cmdRQ1(args []string) error {
+	fs := flag.NewFlagSet("rq1", flag.ExitOnError)
+	dir := fs.String("suite", "", "suite directory written by ffeval suite")
+	out := fs.String("out", "", "output directory for warnings and labels")
+	ffbin := fs.String("ffcheck", "", "ffcheck binary built from the frozen commit")
+	commit := fs.String("commit", "", "commit the ffcheck binary was built from")
+	gosec := fs.String("gosec", "gosec", "gosec binary")
+	fs.Parse(args)
+	if *dir == "" || *out == "" || *ffbin == "" {
+		return fmt.Errorf("-suite, -out, and -ffcheck are required")
+	}
+	root, err := filepath.Abs(*dir)
+	if err != nil {
+		return err
+	}
+	m, err := suite.ReadManifest(root)
+	if err != nil {
+		return err
+	}
+	tools := []run.Tool{run.FfcheckTool{Binary: *ffbin, Commit: *commit}, run.GoVetTool{}, run.GosecTool{Binary: *gosec}}
+	if err := os.MkdirAll(*out, 0o755); err != nil {
+		return err
+	}
+	versions := map[string]string{}
+	all := map[string][]run.Warning{}
+	for _, t := range tools {
+		v, err := t.Version()
+		if err != nil {
+			return err
+		}
+		versions[t.Name()] = v
+		ws, err := t.Run(root, "./...")
+		if err != nil {
+			return err
+		}
+		all[t.Name()] = ws
+	}
+	if err := writeJSON(filepath.Join(*out, "warnings.json"), all); err != nil {
+		return err
+	}
+	if err := writeJSON(filepath.Join(*out, "versions.json"), versions); err != nil {
+		return err
+	}
+	f, err := os.Create(filepath.Join(*out, "labels.csv"))
+	if err != nil {
+		return err
+	}
+	defer f.Close()
+	w := csv.NewWriter(f)
+	w.Write([]string{"id", "rule", "entry", "flow", "split", "rewrite", "violating", "tool", "flagged", "outcome"})
+	mt := run.Matcher{Root: root}
+	for _, e := range m.Programs {
+		for _, t := range tools {
+			o := mt.Match(e, all[t.Name()])
+			w.Write([]string{e.ID, e.Rule, e.Entry, e.Flow, e.Split, e.Rewrite, strconv.FormatBool(e.Violating),
+				t.Name(), strconv.FormatBool(mt.Flagged(e, all[t.Name()])), o.String()})
+		}
+	}
+	w.Flush()
+	fmt.Printf("labeled %d programs with %d tools in %s\n", len(m.Programs), len(tools), *out)
+	return w.Error()
+}
+
+func writeJSON(path string, v any) error {
+	b, err := json.MarshalIndent(v, "", "  ")
+	if err != nil {
+		return err
+	}
+	return os.WriteFile(path, append(b, '\n'), 0o644)
+}
