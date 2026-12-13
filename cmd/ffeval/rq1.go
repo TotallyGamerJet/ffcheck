@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"sort"
 	"strconv"
 
 	"ffcheck/ffeval/run"
@@ -60,6 +61,16 @@ func cmdRQ1(args []string) error {
 			}
 			rel[name] = append(rel[name], w)
 		}
+		sort.Slice(rel[name], func(i, j int) bool {
+			a, b := rel[name][i], rel[name][j]
+			if a.File != b.File {
+				return a.File < b.File
+			}
+			if a.Line != b.Line {
+				return a.Line < b.Line
+			}
+			return a.RuleID < b.RuleID
+		})
 	}
 	if err := writeJSON(filepath.Join(*out, "warnings.json"), rel); err != nil {
 		return err

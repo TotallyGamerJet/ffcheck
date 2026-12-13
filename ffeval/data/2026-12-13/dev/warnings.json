@@ -2,27 +2,19 @@
   "ffcheck": [
     {
       "tool": "ffcheck",
+      "file": "dev/ffi001-registerfunc-crosspkg-v/p.go",
+      "line": 15,
+      "end_line": 15,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.Title) to native code through Send (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
       "file": "dev/ffi001-registerfunc-direct-v/p.go",
       "line": 20,
       "end_line": 20,
       "rule_id": "FFI001",
       "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterFunc binding); pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "dev/ffi001-registerlibfunc-direct-v/p.go",
-      "line": 20,
-      "end_line": 20,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "dev/ffi001-syscalln-helper-v/p.go",
-      "line": 21,
-      "end_line": 21,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through send (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
     },
     {
       "tool": "ffcheck",
@@ -50,6 +42,22 @@
     },
     {
       "tool": "ffcheck",
+      "file": "dev/ffi001-registerlibfunc-direct-v/p.go",
+      "line": 20,
+      "end_line": 20,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "dev/ffi001-registerlibfunc-helper-v/p.go",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through send (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
       "file": "dev/ffi001-syscalln-crosspkg-v/p.go",
       "line": 15,
       "end_line": 15,
@@ -66,25 +74,9 @@
     },
     {
       "tool": "ffcheck",
-      "file": "dev/ffi002-registerfunc-field-v/p.go",
-      "line": 24,
-      "end_line": 24,
-      "rule_id": "FFI002",
-      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "dev/ffi003-syscalln-direct-v/p.go",
-      "line": 16,
-      "end_line": 16,
-      "rule_id": "FFI003",
-      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "dev/ffi001-registerlibfunc-helper-v/p.go",
-      "line": 24,
-      "end_line": 24,
+      "file": "dev/ffi001-syscalln-helper-v/p.go",
+      "line": 21,
+      "end_line": 21,
       "rule_id": "FFI001",
       "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through send (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
     },
@@ -98,19 +90,19 @@
     },
     {
       "tool": "ffcheck",
-      "file": "dev/ffi003-syscalln-local-v/p.go",
-      "line": 17,
-      "end_line": 17,
-      "rule_id": "FFI003",
-      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
-    },
-    {
-      "tool": "ffcheck",
       "file": "dev/ffi002-registerfunc-crosspkg-v/p.go",
       "line": 14,
       "end_line": 14,
       "rule_id": "FFI002",
       "message": "FFI002: argument 2 passes a Go pointer to Send (function that passes its argument to native code), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "dev/ffi002-registerfunc-field-v/p.go",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "FFI002",
+      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
     },
     {
       "tool": "ffcheck",
@@ -146,6 +138,14 @@
     },
     {
       "tool": "ffcheck",
+      "file": "dev/ffi003-syscalln-direct-v/p.go",
+      "line": 16,
+      "end_line": 16,
+      "rule_id": "FFI003",
+      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
+    },
+    {
+      "tool": "ffcheck",
       "file": "dev/ffi003-syscalln-field-v/p.go",
       "line": 18,
       "end_line": 18,
@@ -154,108 +154,20 @@
     },
     {
       "tool": "ffcheck",
-      "file": "dev/ffi001-registerfunc-crosspkg-v/p.go",
-      "line": 15,
-      "end_line": 15,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.Title) to native code through Send (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+      "file": "dev/ffi003-syscalln-local-v/p.go",
+      "line": 17,
+      "end_line": 17,
+      "rule_id": "FFI003",
+      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
     }
   ],
   "go vet": [],
   "gosec": [
     {
       "tool": "gosec",
-      "file": "dev/ffi003-syscalln-local-v/p.go",
-      "line": 17,
-      "end_line": 17,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi003-syscalln-local-c/p.go",
-      "line": 17,
-      "end_line": 17,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi003-syscalln-field-v/p.go",
-      "line": 18,
-      "end_line": 18,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi003-syscalln-field-c/p.go",
-      "line": 18,
-      "end_line": 18,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi003-syscalln-direct-v/p.go",
-      "line": 16,
-      "end_line": 16,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi003-syscalln-direct-c/p.go",
-      "line": 16,
-      "end_line": 16,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi001-syscalln-local-v/p.go",
-      "line": 18,
-      "end_line": 18,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi001-syscalln-local-c/p.go",
-      "line": 22,
-      "end_line": 22,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi001-syscalln-helper-v/p.go",
-      "line": 15,
-      "end_line": 15,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi001-syscalln-helper-c/p.go",
-      "line": 16,
-      "end_line": 16,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi001-syscalln-direct-v/p.go",
-      "line": 17,
-      "end_line": 17,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "dev/ffi001-syscalln-direct-c/p.go",
-      "line": 21,
-      "end_line": 21,
+      "file": "dev/ffi001-syscalln-crosspkg-c/lib/lib.go",
+      "line": 13,
+      "end_line": 13,
       "rule_id": "G103",
       "message": "Use of unsafe calls should be audited"
     },
@@ -269,9 +181,97 @@
     },
     {
       "tool": "gosec",
-      "file": "dev/ffi001-syscalln-crosspkg-c/lib/lib.go",
-      "line": 13,
-      "end_line": 13,
+      "file": "dev/ffi001-syscalln-direct-c/p.go",
+      "line": 21,
+      "end_line": 21,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi001-syscalln-direct-v/p.go",
+      "line": 17,
+      "end_line": 17,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi001-syscalln-helper-c/p.go",
+      "line": 16,
+      "end_line": 16,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi001-syscalln-helper-v/p.go",
+      "line": 15,
+      "end_line": 15,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi001-syscalln-local-c/p.go",
+      "line": 22,
+      "end_line": 22,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi001-syscalln-local-v/p.go",
+      "line": 18,
+      "end_line": 18,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi003-syscalln-direct-c/p.go",
+      "line": 16,
+      "end_line": 16,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi003-syscalln-direct-v/p.go",
+      "line": 16,
+      "end_line": 16,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi003-syscalln-field-c/p.go",
+      "line": 18,
+      "end_line": 18,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi003-syscalln-field-v/p.go",
+      "line": 18,
+      "end_line": 18,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi003-syscalln-local-c/p.go",
+      "line": 17,
+      "end_line": 17,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "dev/ffi003-syscalln-local-v/p.go",
+      "line": 17,
+      "end_line": 17,
       "rule_id": "G103",
       "message": "Use of unsafe calls should be audited"
     }

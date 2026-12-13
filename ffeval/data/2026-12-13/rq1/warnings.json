@@ -2,83 +2,19 @@
   "ffcheck": [
     {
       "tool": "ffcheck",
-      "file": "rewritten/ffi001-syscalln-field-v-rename/p.go",
-      "line": 19,
-      "end_line": 19,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.label) to native code through purego.SyscallN; pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "heldout/ffi002-registerlibfunc-local-v/p.go",
-      "line": 21,
-      "end_line": 21,
-      "rule_id": "FFI002",
-      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi002-registerfunc-direct-v-extract/p.go",
-      "line": 23,
-      "end_line": 23,
-      "rule_id": "FFI002",
-      "message": "FFI002: argument 2 passes a Go pointer to invoke (function that passes its argument to native code), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi002-registerlibfunc-direct-v-closure/p.go",
-      "line": 21,
-      "end_line": 21,
-      "rule_id": "FFI002",
-      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi003-syscalln-helper-v-reorder/p.go",
-      "line": 15,
-      "end_line": 15,
-      "rule_id": "FFI003",
-      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi001-registerlibfunc-field-v-rename/p.go",
-      "line": 24,
-      "end_line": 24,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.label) to native code through nativeLen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "heldout/ffi002-registerlibfunc-direct-v/p.go",
-      "line": 20,
-      "end_line": 20,
-      "rule_id": "FFI002",
-      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi001-registerfunc-local-v-reorder/p.go",
-      "line": 20,
-      "end_line": 20,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterFunc binding); pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi003-syscalln-crosspkg-v-rename/lib/lib.go",
-      "line": 13,
-      "end_line": 13,
-      "rule_id": "FFI003",
-      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
-    },
-    {
-      "tool": "ffcheck",
       "file": "heldout/ffi001-registerfunc-local-v/p.go",
       "line": 21,
       "end_line": 21,
       "rule_id": "FFI001",
       "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterFunc binding); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "heldout/ffi001-registerlibfunc-field-v/p.go",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
     },
     {
       "tool": "ffcheck",
@@ -106,6 +42,118 @@
     },
     {
       "tool": "ffcheck",
+      "file": "heldout/ffi002-registerfunc-local-v/p.go",
+      "line": 21,
+      "end_line": 21,
+      "rule_id": "FFI002",
+      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "heldout/ffi002-registerlibfunc-direct-v/p.go",
+      "line": 20,
+      "end_line": 20,
+      "rule_id": "FFI002",
+      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "heldout/ffi002-registerlibfunc-local-v/p.go",
+      "line": 21,
+      "end_line": 21,
+      "rule_id": "FFI002",
+      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "heldout/ffi003-syscalln-crosspkg-v/lib/lib.go",
+      "line": 13,
+      "end_line": 13,
+      "rule_id": "FFI003",
+      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "heldout/ffi003-syscalln-helper-v/p.go",
+      "line": 15,
+      "end_line": 15,
+      "rule_id": "FFI003",
+      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-registerfunc-local-v-extract/p.go",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through invoke (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-registerfunc-local-v-reorder/p.go",
+      "line": 20,
+      "end_line": 20,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterFunc binding); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-registerlibfunc-field-v-extract/p.go",
+      "line": 27,
+      "end_line": 27,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through invoke (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-registerlibfunc-field-v-rename/p.go",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.label) to native code through nativeLen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-registerlibfunc-local-v-extract/p.go",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through invoke (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-registerlibfunc-local-v-rename/p.go",
+      "line": 21,
+      "end_line": 21,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.label) to native code through nativeLen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-syscalln-field-v-rename/p.go",
+      "line": 19,
+      "end_line": 19,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.label) to native code through purego.SyscallN; pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi001-syscalln-field-v-slice/p.go",
+      "line": 20,
+      "end_line": 20,
+      "rule_id": "FFI001",
+      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through purego.SyscallN; pin the nested pointer with runtime.Pinner before the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi002-registerfunc-direct-v-extract/p.go",
+      "line": 23,
+      "end_line": 23,
+      "rule_id": "FFI002",
+      "message": "FFI002: argument 2 passes a Go pointer to invoke (function that passes its argument to native code), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
+    },
+    {
+      "tool": "ffcheck",
       "file": "rewritten/ffi002-registerfunc-direct-v-rename/p.go",
       "line": 20,
       "end_line": 20,
@@ -130,51 +178,19 @@
     },
     {
       "tool": "ffcheck",
-      "file": "rewritten/ffi003-syscalln-crosspkg-v-reorder/lib/lib.go",
-      "line": 13,
-      "end_line": 13,
-      "rule_id": "FFI003",
-      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "heldout/ffi003-syscalln-helper-v/p.go",
-      "line": 15,
-      "end_line": 15,
-      "rule_id": "FFI003",
-      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi001-registerlibfunc-field-v-extract/p.go",
-      "line": 27,
-      "end_line": 27,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through invoke (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi001-syscalln-field-v-slice/p.go",
-      "line": 20,
-      "end_line": 20,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through purego.SyscallN; pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi003-syscalln-helper-v-inline/p.go",
-      "line": 17,
-      "end_line": 17,
-      "rule_id": "FFI003",
-      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "rewritten/ffi001-registerlibfunc-local-v-rename/p.go",
+      "file": "rewritten/ffi002-registerlibfunc-direct-v-closure/p.go",
       "line": 21,
       "end_line": 21,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.label) to native code through nativeLen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+      "rule_id": "FFI002",
+      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi002-registerlibfunc-direct-v-slice/p.go",
+      "line": 21,
+      "end_line": 21,
+      "rule_id": "FFI002",
+      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
     },
     {
       "tool": "ffcheck",
@@ -194,31 +210,7 @@
     },
     {
       "tool": "ffcheck",
-      "file": "rewritten/ffi002-registerlibfunc-direct-v-slice/p.go",
-      "line": 21,
-      "end_line": 21,
-      "rule_id": "FFI002",
-      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterLibFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "heldout/ffi001-registerlibfunc-field-v/p.go",
-      "line": 24,
-      "end_line": 24,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.title) to native code through strlen (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "heldout/ffi002-registerfunc-local-v/p.go",
-      "line": 21,
-      "end_line": 21,
-      "rule_id": "FFI002",
-      "message": "FFI002: argument 1 passes a Go pointer to setCallback (purego.RegisterFunc binding), which retains it after the call, without runtime.Pinner or runtime.KeepAlive"
-    },
-    {
-      "tool": "ffcheck",
-      "file": "heldout/ffi003-syscalln-crosspkg-v/lib/lib.go",
+      "file": "rewritten/ffi003-syscalln-crosspkg-v-rename/lib/lib.go",
       "line": 13,
       "end_line": 13,
       "rule_id": "FFI003",
@@ -226,58 +218,50 @@
     },
     {
       "tool": "ffcheck",
-      "file": "rewritten/ffi001-registerfunc-local-v-extract/p.go",
-      "line": 24,
-      "end_line": 24,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through invoke (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+      "file": "rewritten/ffi003-syscalln-crosspkg-v-reorder/lib/lib.go",
+      "line": 13,
+      "end_line": 13,
+      "rule_id": "FFI003",
+      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
     },
     {
       "tool": "ffcheck",
-      "file": "rewritten/ffi001-registerlibfunc-local-v-extract/p.go",
-      "line": 24,
-      "end_line": 24,
-      "rule_id": "FFI001",
-      "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer (.title) to native code through invoke (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+      "file": "rewritten/ffi003-syscalln-helper-v-inline/p.go",
+      "line": 17,
+      "end_line": 17,
+      "rule_id": "FFI003",
+      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
+    },
+    {
+      "tool": "ffcheck",
+      "file": "rewritten/ffi003-syscalln-helper-v-reorder/p.go",
+      "line": 15,
+      "end_line": 15,
+      "rule_id": "FFI003",
+      "message": "FFI003: unsafe.Pointer is converted to uintptr outside the purego.SyscallN call expression, so the object it points to is not kept alive for the call; convert inside the call"
     }
   ],
   "go vet": [],
   "gosec": [
     {
       "tool": "gosec",
-      "file": "rewritten/ffi003-syscalln-helper-v-reorder/p.go",
-      "line": 15,
-      "end_line": 15,
+      "file": "heldout/ffi001-syscalln-field-c/p.go",
+      "line": 23,
+      "end_line": 23,
       "rule_id": "G103",
       "message": "Use of unsafe calls should be audited"
     },
     {
       "tool": "gosec",
-      "file": "rewritten/ffi003-syscalln-helper-v-inline/p.go",
-      "line": 17,
-      "end_line": 17,
+      "file": "heldout/ffi001-syscalln-field-v/p.go",
+      "line": 19,
+      "end_line": 19,
       "rule_id": "G103",
       "message": "Use of unsafe calls should be audited"
     },
     {
       "tool": "gosec",
-      "file": "rewritten/ffi003-syscalln-helper-c-rename/p.go",
-      "line": 15,
-      "end_line": 15,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "rewritten/ffi003-syscalln-helper-c-inline/p.go",
-      "line": 17,
-      "end_line": 17,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "rewritten/ffi003-syscalln-crosspkg-v-reorder/lib/lib.go",
+      "file": "heldout/ffi003-syscalln-crosspkg-c/lib/lib.go",
       "line": 13,
       "end_line": 13,
       "rule_id": "G103",
@@ -285,7 +269,63 @@
     },
     {
       "tool": "gosec",
-      "file": "rewritten/ffi003-syscalln-crosspkg-v-rename/lib/lib.go",
+      "file": "heldout/ffi003-syscalln-crosspkg-v/lib/lib.go",
+      "line": 13,
+      "end_line": 13,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "heldout/ffi003-syscalln-helper-c/p.go",
+      "line": 15,
+      "end_line": 15,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "heldout/ffi003-syscalln-helper-v/p.go",
+      "line": 15,
+      "end_line": 15,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "rewritten/ffi001-syscalln-field-c-rename/p.go",
+      "line": 23,
+      "end_line": 23,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "rewritten/ffi001-syscalln-field-c-slice/p.go",
+      "line": 24,
+      "end_line": 24,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "rewritten/ffi001-syscalln-field-v-rename/p.go",
+      "line": 19,
+      "end_line": 19,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "rewritten/ffi001-syscalln-field-v-slice/p.go",
+      "line": 20,
+      "end_line": 20,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "rewritten/ffi003-syscalln-crosspkg-c-reorder/lib/lib.go",
       "line": 13,
       "end_line": 13,
       "rule_id": "G103",
@@ -301,7 +341,7 @@
     },
     {
       "tool": "gosec",
-      "file": "rewritten/ffi003-syscalln-crosspkg-c-reorder/lib/lib.go",
+      "file": "rewritten/ffi003-syscalln-crosspkg-v-rename/lib/lib.go",
       "line": 13,
       "end_line": 13,
       "rule_id": "G103",
@@ -309,39 +349,23 @@
     },
     {
       "tool": "gosec",
-      "file": "rewritten/ffi001-syscalln-field-v-slice/p.go",
-      "line": 20,
-      "end_line": 20,
+      "file": "rewritten/ffi003-syscalln-crosspkg-v-reorder/lib/lib.go",
+      "line": 13,
+      "end_line": 13,
       "rule_id": "G103",
       "message": "Use of unsafe calls should be audited"
     },
     {
       "tool": "gosec",
-      "file": "rewritten/ffi001-syscalln-field-v-rename/p.go",
-      "line": 19,
-      "end_line": 19,
+      "file": "rewritten/ffi003-syscalln-helper-c-inline/p.go",
+      "line": 17,
+      "end_line": 17,
       "rule_id": "G103",
       "message": "Use of unsafe calls should be audited"
     },
     {
       "tool": "gosec",
-      "file": "rewritten/ffi001-syscalln-field-c-slice/p.go",
-      "line": 24,
-      "end_line": 24,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "rewritten/ffi001-syscalln-field-c-rename/p.go",
-      "line": 23,
-      "end_line": 23,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "heldout/ffi003-syscalln-helper-v/p.go",
+      "file": "rewritten/ffi003-syscalln-helper-c-rename/p.go",
       "line": 15,
       "end_line": 15,
       "rule_id": "G103",
@@ -349,41 +373,17 @@
     },
     {
       "tool": "gosec",
-      "file": "heldout/ffi003-syscalln-helper-c/p.go",
+      "file": "rewritten/ffi003-syscalln-helper-v-inline/p.go",
+      "line": 17,
+      "end_line": 17,
+      "rule_id": "G103",
+      "message": "Use of unsafe calls should be audited"
+    },
+    {
+      "tool": "gosec",
+      "file": "rewritten/ffi003-syscalln-helper-v-reorder/p.go",
       "line": 15,
       "end_line": 15,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "heldout/ffi003-syscalln-crosspkg-v/lib/lib.go",
-      "line": 13,
-      "end_line": 13,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "heldout/ffi003-syscalln-crosspkg-c/lib/lib.go",
-      "line": 13,
-      "end_line": 13,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "heldout/ffi001-syscalln-field-v/p.go",
-      "line": 19,
-      "end_line": 19,
-      "rule_id": "G103",
-      "message": "Use of unsafe calls should be audited"
-    },
-    {
-      "tool": "gosec",
-      "file": "heldout/ffi001-syscalln-field-c/p.go",
-      "line": 23,
-      "end_line": 23,
       "rule_id": "G103",
       "message": "Use of unsafe calls should be audited"
     }
