@@ -1,0 +1,5 @@
+{
+  "ffcheck": "a284c655fcaf1bdec040610cc5f976db4f751bd3",
+  "go vet": "go1.26.5",
+  "gosec": "v2.30.0"
+}

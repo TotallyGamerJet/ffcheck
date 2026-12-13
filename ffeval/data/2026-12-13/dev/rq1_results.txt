@@ -1,0 +1,11 @@
+programs: 40
+
+tool      TP  FP  FN  TN  precision [95% CI]     recall [95% CI]        F1 [95% CI]           
+ffcheck   20   0   0  20  1.000 [0.839, 1.000]   1.000 [0.839, 1.000]   1.000 [1.000, 1.000]  
+go vet     0   0  20  20  undefined              0.000 [0.000, 0.161]   0.000 [0.000, 0.000]  
+gosec      5   5  15  15  0.500 [0.237, 0.763]   0.250 [0.112, 0.469]   0.333 [0.091, 0.533]  
+
+McNemar ffcheck vs go vet  b=20 c=0 exact p=1.91e-06 Holm p=3.81e-06 reject H1_0: true
+McNemar ffcheck vs gosec   b=20 c=0 exact p=1.91e-06 Holm p=3.81e-06 reject H1_0: true
+
+NFR1 (precision >= .80 and recall >= .70): true

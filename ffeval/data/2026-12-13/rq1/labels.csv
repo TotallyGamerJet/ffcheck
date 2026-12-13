@@ -1,0 +1,181 @@
+id,rule,entry,flow,split,rewrite,violating,tool,flagged,outcome
+ffi001-syscalln-field-v,FFI001,SyscallN,field,heldout,,true,ffcheck,true,TP
+ffi001-syscalln-field-v,FFI001,SyscallN,field,heldout,,true,go vet,false,FN
+ffi001-syscalln-field-v,FFI001,SyscallN,field,heldout,,true,gosec,true,TP
+ffi001-syscalln-field-c,FFI001,SyscallN,field,heldout,,false,ffcheck,false,TN
+ffi001-syscalln-field-c,FFI001,SyscallN,field,heldout,,false,go vet,false,TN
+ffi001-syscalln-field-c,FFI001,SyscallN,field,heldout,,false,gosec,true,FP
+ffi001-registerfunc-local-v,FFI001,RegisterFunc,local,heldout,,true,ffcheck,true,TP
+ffi001-registerfunc-local-v,FFI001,RegisterFunc,local,heldout,,true,go vet,false,FN
+ffi001-registerfunc-local-v,FFI001,RegisterFunc,local,heldout,,true,gosec,false,FN
+ffi001-registerfunc-local-c,FFI001,RegisterFunc,local,heldout,,false,ffcheck,false,TN
+ffi001-registerfunc-local-c,FFI001,RegisterFunc,local,heldout,,false,go vet,false,TN
+ffi001-registerfunc-local-c,FFI001,RegisterFunc,local,heldout,,false,gosec,false,TN
+ffi001-registerlibfunc-local-v,FFI001,RegisterLibFunc,local,heldout,,true,ffcheck,true,TP
+ffi001-registerlibfunc-local-v,FFI001,RegisterLibFunc,local,heldout,,true,go vet,false,FN
+ffi001-registerlibfunc-local-v,FFI001,RegisterLibFunc,local,heldout,,true,gosec,false,FN
+ffi001-registerlibfunc-local-c,FFI001,RegisterLibFunc,local,heldout,,false,ffcheck,false,TN
+ffi001-registerlibfunc-local-c,FFI001,RegisterLibFunc,local,heldout,,false,go vet,false,TN
+ffi001-registerlibfunc-local-c,FFI001,RegisterLibFunc,local,heldout,,false,gosec,false,TN
+ffi001-registerlibfunc-field-v,FFI001,RegisterLibFunc,field,heldout,,true,ffcheck,true,TP
+ffi001-registerlibfunc-field-v,FFI001,RegisterLibFunc,field,heldout,,true,go vet,false,FN
+ffi001-registerlibfunc-field-v,FFI001,RegisterLibFunc,field,heldout,,true,gosec,false,FN
+ffi001-registerlibfunc-field-c,FFI001,RegisterLibFunc,field,heldout,,false,ffcheck,false,TN
+ffi001-registerlibfunc-field-c,FFI001,RegisterLibFunc,field,heldout,,false,go vet,false,TN
+ffi001-registerlibfunc-field-c,FFI001,RegisterLibFunc,field,heldout,,false,gosec,false,TN
+ffi002-registerfunc-direct-v,FFI002,RegisterFunc,direct,heldout,,true,ffcheck,true,TP
+ffi002-registerfunc-direct-v,FFI002,RegisterFunc,direct,heldout,,true,go vet,false,FN
+ffi002-registerfunc-direct-v,FFI002,RegisterFunc,direct,heldout,,true,gosec,false,FN
+ffi002-registerfunc-direct-c,FFI002,RegisterFunc,direct,heldout,,false,ffcheck,false,TN
+ffi002-registerfunc-direct-c,FFI002,RegisterFunc,direct,heldout,,false,go vet,false,TN
+ffi002-registerfunc-direct-c,FFI002,RegisterFunc,direct,heldout,,false,gosec,false,TN
+ffi002-registerfunc-local-v,FFI002,RegisterFunc,local,heldout,,true,ffcheck,true,TP
+ffi002-registerfunc-local-v,FFI002,RegisterFunc,local,heldout,,true,go vet,false,FN
+ffi002-registerfunc-local-v,FFI002,RegisterFunc,local,heldout,,true,gosec,false,FN
+ffi002-registerfunc-local-c,FFI002,RegisterFunc,local,heldout,,false,ffcheck,false,TN
+ffi002-registerfunc-local-c,FFI002,RegisterFunc,local,heldout,,false,go vet,false,TN
+ffi002-registerfunc-local-c,FFI002,RegisterFunc,local,heldout,,false,gosec,false,TN
+ffi002-registerlibfunc-direct-v,FFI002,RegisterLibFunc,direct,heldout,,true,ffcheck,true,TP
+ffi002-registerlibfunc-direct-v,FFI002,RegisterLibFunc,direct,heldout,,true,go vet,false,FN
+ffi002-registerlibfunc-direct-v,FFI002,RegisterLibFunc,direct,heldout,,true,gosec,false,FN
+ffi002-registerlibfunc-direct-c,FFI002,RegisterLibFunc,direct,heldout,,false,ffcheck,false,TN
+ffi002-registerlibfunc-direct-c,FFI002,RegisterLibFunc,direct,heldout,,false,go vet,false,TN
+ffi002-registerlibfunc-direct-c,FFI002,RegisterLibFunc,direct,heldout,,false,gosec,false,TN
+ffi002-registerlibfunc-local-v,FFI002,RegisterLibFunc,local,heldout,,true,ffcheck,true,TP
+ffi002-registerlibfunc-local-v,FFI002,RegisterLibFunc,local,heldout,,true,go vet,false,FN
+ffi002-registerlibfunc-local-v,FFI002,RegisterLibFunc,local,heldout,,true,gosec,false,FN
+ffi002-registerlibfunc-local-c,FFI002,RegisterLibFunc,local,heldout,,false,ffcheck,false,TN
+ffi002-registerlibfunc-local-c,FFI002,RegisterLibFunc,local,heldout,,false,go vet,false,TN
+ffi002-registerlibfunc-local-c,FFI002,RegisterLibFunc,local,heldout,,false,gosec,false,TN
+ffi003-syscalln-helper-v,FFI003,SyscallN,helper,heldout,,true,ffcheck,true,TP
+ffi003-syscalln-helper-v,FFI003,SyscallN,helper,heldout,,true,go vet,false,FN
+ffi003-syscalln-helper-v,FFI003,SyscallN,helper,heldout,,true,gosec,true,TP
+ffi003-syscalln-helper-c,FFI003,SyscallN,helper,heldout,,false,ffcheck,false,TN
+ffi003-syscalln-helper-c,FFI003,SyscallN,helper,heldout,,false,go vet,false,TN
+ffi003-syscalln-helper-c,FFI003,SyscallN,helper,heldout,,false,gosec,true,FP
+ffi003-syscalln-crosspkg-v,FFI003,SyscallN,crosspkg,heldout,,true,ffcheck,true,TP
+ffi003-syscalln-crosspkg-v,FFI003,SyscallN,crosspkg,heldout,,true,go vet,false,FN
+ffi003-syscalln-crosspkg-v,FFI003,SyscallN,crosspkg,heldout,,true,gosec,true,TP
+ffi003-syscalln-crosspkg-c,FFI003,SyscallN,crosspkg,heldout,,false,ffcheck,false,TN
+ffi003-syscalln-crosspkg-c,FFI003,SyscallN,crosspkg,heldout,,false,go vet,false,TN
+ffi003-syscalln-crosspkg-c,FFI003,SyscallN,crosspkg,heldout,,false,gosec,true,FP
+ffi001-syscalln-field-v-slice,FFI001,SyscallN,field,rewritten,slice,true,ffcheck,true,TP
+ffi001-syscalln-field-v-slice,FFI001,SyscallN,field,rewritten,slice,true,go vet,false,FN
+ffi001-syscalln-field-v-slice,FFI001,SyscallN,field,rewritten,slice,true,gosec,true,TP
+ffi001-syscalln-field-v-rename,FFI001,SyscallN,field,rewritten,rename,true,ffcheck,true,TP
+ffi001-syscalln-field-v-rename,FFI001,SyscallN,field,rewritten,rename,true,go vet,false,FN
+ffi001-syscalln-field-v-rename,FFI001,SyscallN,field,rewritten,rename,true,gosec,true,TP
+ffi001-syscalln-field-c-rename,FFI001,SyscallN,field,rewritten,rename,false,ffcheck,false,TN
+ffi001-syscalln-field-c-rename,FFI001,SyscallN,field,rewritten,rename,false,go vet,false,TN
+ffi001-syscalln-field-c-rename,FFI001,SyscallN,field,rewritten,rename,false,gosec,true,FP
+ffi001-syscalln-field-c-slice,FFI001,SyscallN,field,rewritten,slice,false,ffcheck,false,TN
+ffi001-syscalln-field-c-slice,FFI001,SyscallN,field,rewritten,slice,false,go vet,false,TN
+ffi001-syscalln-field-c-slice,FFI001,SyscallN,field,rewritten,slice,false,gosec,true,FP
+ffi001-registerfunc-local-v-extract,FFI001,RegisterFunc,local,rewritten,extract,true,ffcheck,true,TP
+ffi001-registerfunc-local-v-extract,FFI001,RegisterFunc,local,rewritten,extract,true,go vet,false,FN
+ffi001-registerfunc-local-v-extract,FFI001,RegisterFunc,local,rewritten,extract,true,gosec,false,FN
+ffi001-registerfunc-local-v-reorder,FFI001,RegisterFunc,local,rewritten,reorder,true,ffcheck,true,TP
+ffi001-registerfunc-local-v-reorder,FFI001,RegisterFunc,local,rewritten,reorder,true,go vet,false,FN
+ffi001-registerfunc-local-v-reorder,FFI001,RegisterFunc,local,rewritten,reorder,true,gosec,false,FN
+ffi001-registerfunc-local-c-reorder,FFI001,RegisterFunc,local,rewritten,reorder,false,ffcheck,false,TN
+ffi001-registerfunc-local-c-reorder,FFI001,RegisterFunc,local,rewritten,reorder,false,go vet,false,TN
+ffi001-registerfunc-local-c-reorder,FFI001,RegisterFunc,local,rewritten,reorder,false,gosec,false,TN
+ffi001-registerfunc-local-c-closure,FFI001,RegisterFunc,local,rewritten,closure,false,ffcheck,false,TN
+ffi001-registerfunc-local-c-closure,FFI001,RegisterFunc,local,rewritten,closure,false,go vet,false,TN
+ffi001-registerfunc-local-c-closure,FFI001,RegisterFunc,local,rewritten,closure,false,gosec,false,TN
+ffi001-registerlibfunc-local-v-extract,FFI001,RegisterLibFunc,local,rewritten,extract,true,ffcheck,true,TP
+ffi001-registerlibfunc-local-v-extract,FFI001,RegisterLibFunc,local,rewritten,extract,true,go vet,false,FN
+ffi001-registerlibfunc-local-v-extract,FFI001,RegisterLibFunc,local,rewritten,extract,true,gosec,false,FN
+ffi001-registerlibfunc-local-v-rename,FFI001,RegisterLibFunc,local,rewritten,rename,true,ffcheck,true,TP
+ffi001-registerlibfunc-local-v-rename,FFI001,RegisterLibFunc,local,rewritten,rename,true,go vet,false,FN
+ffi001-registerlibfunc-local-v-rename,FFI001,RegisterLibFunc,local,rewritten,rename,true,gosec,false,FN
+ffi001-registerlibfunc-local-c-slice,FFI001,RegisterLibFunc,local,rewritten,slice,false,ffcheck,false,TN
+ffi001-registerlibfunc-local-c-slice,FFI001,RegisterLibFunc,local,rewritten,slice,false,go vet,false,TN
+ffi001-registerlibfunc-local-c-slice,FFI001,RegisterLibFunc,local,rewritten,slice,false,gosec,false,TN
+ffi001-registerlibfunc-local-c-extract,FFI001,RegisterLibFunc,local,rewritten,extract,false,ffcheck,false,TN
+ffi001-registerlibfunc-local-c-extract,FFI001,RegisterLibFunc,local,rewritten,extract,false,go vet,false,TN
+ffi001-registerlibfunc-local-c-extract,FFI001,RegisterLibFunc,local,rewritten,extract,false,gosec,false,TN
+ffi001-registerlibfunc-field-v-extract,FFI001,RegisterLibFunc,field,rewritten,extract,true,ffcheck,true,TP
+ffi001-registerlibfunc-field-v-extract,FFI001,RegisterLibFunc,field,rewritten,extract,true,go vet,false,FN
+ffi001-registerlibfunc-field-v-extract,FFI001,RegisterLibFunc,field,rewritten,extract,true,gosec,false,FN
+ffi001-registerlibfunc-field-v-rename,FFI001,RegisterLibFunc,field,rewritten,rename,true,ffcheck,true,TP
+ffi001-registerlibfunc-field-v-rename,FFI001,RegisterLibFunc,field,rewritten,rename,true,go vet,false,FN
+ffi001-registerlibfunc-field-v-rename,FFI001,RegisterLibFunc,field,rewritten,rename,true,gosec,false,FN
+ffi001-registerlibfunc-field-c-reorder,FFI001,RegisterLibFunc,field,rewritten,reorder,false,ffcheck,false,TN
+ffi001-registerlibfunc-field-c-reorder,FFI001,RegisterLibFunc,field,rewritten,reorder,false,go vet,false,TN
+ffi001-registerlibfunc-field-c-reorder,FFI001,RegisterLibFunc,field,rewritten,reorder,false,gosec,false,TN
+ffi001-registerlibfunc-field-c-slice,FFI001,RegisterLibFunc,field,rewritten,slice,false,ffcheck,false,TN
+ffi001-registerlibfunc-field-c-slice,FFI001,RegisterLibFunc,field,rewritten,slice,false,go vet,false,TN
+ffi001-registerlibfunc-field-c-slice,FFI001,RegisterLibFunc,field,rewritten,slice,false,gosec,false,TN
+ffi002-registerfunc-direct-v-rename,FFI002,RegisterFunc,direct,rewritten,rename,true,ffcheck,true,TP
+ffi002-registerfunc-direct-v-rename,FFI002,RegisterFunc,direct,rewritten,rename,true,go vet,false,FN
+ffi002-registerfunc-direct-v-rename,FFI002,RegisterFunc,direct,rewritten,rename,true,gosec,false,FN
+ffi002-registerfunc-direct-v-extract,FFI002,RegisterFunc,direct,rewritten,extract,true,ffcheck,true,TP
+ffi002-registerfunc-direct-v-extract,FFI002,RegisterFunc,direct,rewritten,extract,true,go vet,false,FN
+ffi002-registerfunc-direct-v-extract,FFI002,RegisterFunc,direct,rewritten,extract,true,gosec,false,FN
+ffi002-registerfunc-direct-c-slice,FFI002,RegisterFunc,direct,rewritten,slice,false,ffcheck,false,TN
+ffi002-registerfunc-direct-c-slice,FFI002,RegisterFunc,direct,rewritten,slice,false,go vet,false,TN
+ffi002-registerfunc-direct-c-slice,FFI002,RegisterFunc,direct,rewritten,slice,false,gosec,false,TN
+ffi002-registerfunc-direct-c-reorder,FFI002,RegisterFunc,direct,rewritten,reorder,false,ffcheck,false,TN
+ffi002-registerfunc-direct-c-reorder,FFI002,RegisterFunc,direct,rewritten,reorder,false,go vet,false,TN
+ffi002-registerfunc-direct-c-reorder,FFI002,RegisterFunc,direct,rewritten,reorder,false,gosec,false,TN
+ffi002-registerfunc-local-v-rename,FFI002,RegisterFunc,local,rewritten,rename,true,ffcheck,true,TP
+ffi002-registerfunc-local-v-rename,FFI002,RegisterFunc,local,rewritten,rename,true,go vet,false,FN
+ffi002-registerfunc-local-v-rename,FFI002,RegisterFunc,local,rewritten,rename,true,gosec,false,FN
+ffi002-registerfunc-local-v-slice,FFI002,RegisterFunc,local,rewritten,slice,true,ffcheck,true,TP
+ffi002-registerfunc-local-v-slice,FFI002,RegisterFunc,local,rewritten,slice,true,go vet,false,FN
+ffi002-registerfunc-local-v-slice,FFI002,RegisterFunc,local,rewritten,slice,true,gosec,false,FN
+ffi002-registerfunc-local-c-rename,FFI002,RegisterFunc,local,rewritten,rename,false,ffcheck,false,TN
+ffi002-registerfunc-local-c-rename,FFI002,RegisterFunc,local,rewritten,rename,false,go vet,false,TN
+ffi002-registerfunc-local-c-rename,FFI002,RegisterFunc,local,rewritten,rename,false,gosec,false,TN
+ffi002-registerfunc-local-c-slice,FFI002,RegisterFunc,local,rewritten,slice,false,ffcheck,false,TN
+ffi002-registerfunc-local-c-slice,FFI002,RegisterFunc,local,rewritten,slice,false,go vet,false,TN
+ffi002-registerfunc-local-c-slice,FFI002,RegisterFunc,local,rewritten,slice,false,gosec,false,TN
+ffi002-registerlibfunc-direct-v-closure,FFI002,RegisterLibFunc,direct,rewritten,closure,true,ffcheck,true,TP
+ffi002-registerlibfunc-direct-v-closure,FFI002,RegisterLibFunc,direct,rewritten,closure,true,go vet,false,FN
+ffi002-registerlibfunc-direct-v-closure,FFI002,RegisterLibFunc,direct,rewritten,closure,true,gosec,false,FN
+ffi002-registerlibfunc-direct-v-slice,FFI002,RegisterLibFunc,direct,rewritten,slice,true,ffcheck,true,TP
+ffi002-registerlibfunc-direct-v-slice,FFI002,RegisterLibFunc,direct,rewritten,slice,true,go vet,false,FN
+ffi002-registerlibfunc-direct-v-slice,FFI002,RegisterLibFunc,direct,rewritten,slice,true,gosec,false,FN
+ffi002-registerlibfunc-direct-c-rename,FFI002,RegisterLibFunc,direct,rewritten,rename,false,ffcheck,false,TN
+ffi002-registerlibfunc-direct-c-rename,FFI002,RegisterLibFunc,direct,rewritten,rename,false,go vet,false,TN
+ffi002-registerlibfunc-direct-c-rename,FFI002,RegisterLibFunc,direct,rewritten,rename,false,gosec,false,TN
+ffi002-registerlibfunc-direct-c-closure,FFI002,RegisterLibFunc,direct,rewritten,closure,false,ffcheck,false,TN
+ffi002-registerlibfunc-direct-c-closure,FFI002,RegisterLibFunc,direct,rewritten,closure,false,go vet,false,TN
+ffi002-registerlibfunc-direct-c-closure,FFI002,RegisterLibFunc,direct,rewritten,closure,false,gosec,false,TN
+ffi002-registerlibfunc-local-v-rename,FFI002,RegisterLibFunc,local,rewritten,rename,true,ffcheck,true,TP
+ffi002-registerlibfunc-local-v-rename,FFI002,RegisterLibFunc,local,rewritten,rename,true,go vet,false,FN
+ffi002-registerlibfunc-local-v-rename,FFI002,RegisterLibFunc,local,rewritten,rename,true,gosec,false,FN
+ffi002-registerlibfunc-local-v-slice,FFI002,RegisterLibFunc,local,rewritten,slice,true,ffcheck,true,TP
+ffi002-registerlibfunc-local-v-slice,FFI002,RegisterLibFunc,local,rewritten,slice,true,go vet,false,FN
+ffi002-registerlibfunc-local-v-slice,FFI002,RegisterLibFunc,local,rewritten,slice,true,gosec,false,FN
+ffi002-registerlibfunc-local-c-closure,FFI002,RegisterLibFunc,local,rewritten,closure,false,ffcheck,false,TN
+ffi002-registerlibfunc-local-c-closure,FFI002,RegisterLibFunc,local,rewritten,closure,false,go vet,false,TN
+ffi002-registerlibfunc-local-c-closure,FFI002,RegisterLibFunc,local,rewritten,closure,false,gosec,false,TN
+ffi002-registerlibfunc-local-c-reorder,FFI002,RegisterLibFunc,local,rewritten,reorder,false,ffcheck,false,TN
+ffi002-registerlibfunc-local-c-reorder,FFI002,RegisterLibFunc,local,rewritten,reorder,false,go vet,false,TN
+ffi002-registerlibfunc-local-c-reorder,FFI002,RegisterLibFunc,local,rewritten,reorder,false,gosec,false,TN
+ffi003-syscalln-helper-v-inline,FFI003,SyscallN,helper,rewritten,inline,true,ffcheck,true,TP
+ffi003-syscalln-helper-v-inline,FFI003,SyscallN,helper,rewritten,inline,true,go vet,false,FN
+ffi003-syscalln-helper-v-inline,FFI003,SyscallN,helper,rewritten,inline,true,gosec,true,TP
+ffi003-syscalln-helper-v-reorder,FFI003,SyscallN,helper,rewritten,reorder,true,ffcheck,true,TP
+ffi003-syscalln-helper-v-reorder,FFI003,SyscallN,helper,rewritten,reorder,true,go vet,false,FN
+ffi003-syscalln-helper-v-reorder,FFI003,SyscallN,helper,rewritten,reorder,true,gosec,true,TP
+ffi003-syscalln-helper-c-inline,FFI003,SyscallN,helper,rewritten,inline,false,ffcheck,false,TN
+ffi003-syscalln-helper-c-inline,FFI003,SyscallN,helper,rewritten,inline,false,go vet,false,TN
+ffi003-syscalln-helper-c-inline,FFI003,SyscallN,helper,rewritten,inline,false,gosec,true,FP
+ffi003-syscalln-helper-c-rename,FFI003,SyscallN,helper,rewritten,rename,false,ffcheck,false,TN
+ffi003-syscalln-helper-c-rename,FFI003,SyscallN,helper,rewritten,rename,false,go vet,false,TN
+ffi003-syscalln-helper-c-rename,FFI003,SyscallN,helper,rewritten,rename,false,gosec,true,FP
+ffi003-syscalln-crosspkg-v-reorder,FFI003,SyscallN,crosspkg,rewritten,reorder,true,ffcheck,true,TP
+ffi003-syscalln-crosspkg-v-reorder,FFI003,SyscallN,crosspkg,rewritten,reorder,true,go vet,false,FN
+ffi003-syscalln-crosspkg-v-reorder,FFI003,SyscallN,crosspkg,rewritten,reorder,true,gosec,true,TP
+ffi003-syscalln-crosspkg-v-rename,FFI003,SyscallN,crosspkg,rewritten,rename,true,ffcheck,true,TP
+ffi003-syscalln-crosspkg-v-rename,FFI003,SyscallN,crosspkg,rewritten,rename,true,go vet,false,FN
+ffi003-syscalln-crosspkg-v-rename,FFI003,SyscallN,crosspkg,rewritten,rename,true,gosec,true,TP
+ffi003-syscalln-crosspkg-c-slice,FFI003,SyscallN,crosspkg,rewritten,slice,false,ffcheck,false,TN
+ffi003-syscalln-crosspkg-c-slice,FFI003,SyscallN,crosspkg,rewritten,slice,false,go vet,false,TN
+ffi003-syscalln-crosspkg-c-slice,FFI003,SyscallN,crosspkg,rewritten,slice,false,gosec,true,FP
+ffi003-syscalln-crosspkg-c-reorder,FFI003,SyscallN,crosspkg,rewritten,reorder,false,ffcheck,false,TN
+ffi003-syscalln-crosspkg-c-reorder,FFI003,SyscallN,crosspkg,rewritten,reorder,false,go vet,false,TN
+ffi003-syscalln-crosspkg-c-reorder,FFI003,SyscallN,crosspkg,rewritten,reorder,false,gosec,true,FP

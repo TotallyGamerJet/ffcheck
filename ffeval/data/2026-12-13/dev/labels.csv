@@ -1,0 +1,121 @@
+id,rule,entry,flow,split,rewrite,violating,tool,flagged,outcome
+ffi001-syscalln-direct-v,FFI001,SyscallN,direct,dev,,true,ffcheck,true,TP
+ffi001-syscalln-direct-v,FFI001,SyscallN,direct,dev,,true,go vet,false,FN
+ffi001-syscalln-direct-v,FFI001,SyscallN,direct,dev,,true,gosec,true,TP
+ffi001-syscalln-direct-c,FFI001,SyscallN,direct,dev,,false,ffcheck,false,TN
+ffi001-syscalln-direct-c,FFI001,SyscallN,direct,dev,,false,go vet,false,TN
+ffi001-syscalln-direct-c,FFI001,SyscallN,direct,dev,,false,gosec,true,FP
+ffi001-syscalln-local-v,FFI001,SyscallN,local,dev,,true,ffcheck,true,TP
+ffi001-syscalln-local-v,FFI001,SyscallN,local,dev,,true,go vet,false,FN
+ffi001-syscalln-local-v,FFI001,SyscallN,local,dev,,true,gosec,true,TP
+ffi001-syscalln-local-c,FFI001,SyscallN,local,dev,,false,ffcheck,false,TN
+ffi001-syscalln-local-c,FFI001,SyscallN,local,dev,,false,go vet,false,TN
+ffi001-syscalln-local-c,FFI001,SyscallN,local,dev,,false,gosec,true,FP
+ffi001-syscalln-helper-v,FFI001,SyscallN,helper,dev,,true,ffcheck,true,TP
+ffi001-syscalln-helper-v,FFI001,SyscallN,helper,dev,,true,go vet,false,FN
+ffi001-syscalln-helper-v,FFI001,SyscallN,helper,dev,,true,gosec,false,FN
+ffi001-syscalln-helper-c,FFI001,SyscallN,helper,dev,,false,ffcheck,false,TN
+ffi001-syscalln-helper-c,FFI001,SyscallN,helper,dev,,false,go vet,false,TN
+ffi001-syscalln-helper-c,FFI001,SyscallN,helper,dev,,false,gosec,false,TN
+ffi001-syscalln-crosspkg-v,FFI001,SyscallN,crosspkg,dev,,true,ffcheck,true,TP
+ffi001-syscalln-crosspkg-v,FFI001,SyscallN,crosspkg,dev,,true,go vet,false,FN
+ffi001-syscalln-crosspkg-v,FFI001,SyscallN,crosspkg,dev,,true,gosec,false,FN
+ffi001-syscalln-crosspkg-c,FFI001,SyscallN,crosspkg,dev,,false,ffcheck,false,TN
+ffi001-syscalln-crosspkg-c,FFI001,SyscallN,crosspkg,dev,,false,go vet,false,TN
+ffi001-syscalln-crosspkg-c,FFI001,SyscallN,crosspkg,dev,,false,gosec,false,TN
+ffi001-registerfunc-direct-v,FFI001,RegisterFunc,direct,dev,,true,ffcheck,true,TP
+ffi001-registerfunc-direct-v,FFI001,RegisterFunc,direct,dev,,true,go vet,false,FN
+ffi001-registerfunc-direct-v,FFI001,RegisterFunc,direct,dev,,true,gosec,false,FN
+ffi001-registerfunc-direct-c,FFI001,RegisterFunc,direct,dev,,false,ffcheck,false,TN
+ffi001-registerfunc-direct-c,FFI001,RegisterFunc,direct,dev,,false,go vet,false,TN
+ffi001-registerfunc-direct-c,FFI001,RegisterFunc,direct,dev,,false,gosec,false,TN
+ffi001-registerfunc-field-v,FFI001,RegisterFunc,field,dev,,true,ffcheck,true,TP
+ffi001-registerfunc-field-v,FFI001,RegisterFunc,field,dev,,true,go vet,false,FN
+ffi001-registerfunc-field-v,FFI001,RegisterFunc,field,dev,,true,gosec,false,FN
+ffi001-registerfunc-field-c,FFI001,RegisterFunc,field,dev,,false,ffcheck,false,TN
+ffi001-registerfunc-field-c,FFI001,RegisterFunc,field,dev,,false,go vet,false,TN
+ffi001-registerfunc-field-c,FFI001,RegisterFunc,field,dev,,false,gosec,false,TN
+ffi001-registerfunc-helper-v,FFI001,RegisterFunc,helper,dev,,true,ffcheck,true,TP
+ffi001-registerfunc-helper-v,FFI001,RegisterFunc,helper,dev,,true,go vet,false,FN
+ffi001-registerfunc-helper-v,FFI001,RegisterFunc,helper,dev,,true,gosec,false,FN
+ffi001-registerfunc-helper-c,FFI001,RegisterFunc,helper,dev,,false,ffcheck,false,TN
+ffi001-registerfunc-helper-c,FFI001,RegisterFunc,helper,dev,,false,go vet,false,TN
+ffi001-registerfunc-helper-c,FFI001,RegisterFunc,helper,dev,,false,gosec,false,TN
+ffi001-registerfunc-crosspkg-v,FFI001,RegisterFunc,crosspkg,dev,,true,ffcheck,true,TP
+ffi001-registerfunc-crosspkg-v,FFI001,RegisterFunc,crosspkg,dev,,true,go vet,false,FN
+ffi001-registerfunc-crosspkg-v,FFI001,RegisterFunc,crosspkg,dev,,true,gosec,false,FN
+ffi001-registerfunc-crosspkg-c,FFI001,RegisterFunc,crosspkg,dev,,false,ffcheck,false,TN
+ffi001-registerfunc-crosspkg-c,FFI001,RegisterFunc,crosspkg,dev,,false,go vet,false,TN
+ffi001-registerfunc-crosspkg-c,FFI001,RegisterFunc,crosspkg,dev,,false,gosec,false,TN
+ffi001-registerlibfunc-direct-v,FFI001,RegisterLibFunc,direct,dev,,true,ffcheck,true,TP
+ffi001-registerlibfunc-direct-v,FFI001,RegisterLibFunc,direct,dev,,true,go vet,false,FN
+ffi001-registerlibfunc-direct-v,FFI001,RegisterLibFunc,direct,dev,,true,gosec,false,FN
+ffi001-registerlibfunc-direct-c,FFI001,RegisterLibFunc,direct,dev,,false,ffcheck,false,TN
+ffi001-registerlibfunc-direct-c,FFI001,RegisterLibFunc,direct,dev,,false,go vet,false,TN
+ffi001-registerlibfunc-direct-c,FFI001,RegisterLibFunc,direct,dev,,false,gosec,false,TN
+ffi001-registerlibfunc-helper-v,FFI001,RegisterLibFunc,helper,dev,,true,ffcheck,true,TP
+ffi001-registerlibfunc-helper-v,FFI001,RegisterLibFunc,helper,dev,,true,go vet,false,FN
+ffi001-registerlibfunc-helper-v,FFI001,RegisterLibFunc,helper,dev,,true,gosec,false,FN
+ffi001-registerlibfunc-helper-c,FFI001,RegisterLibFunc,helper,dev,,false,ffcheck,false,TN
+ffi001-registerlibfunc-helper-c,FFI001,RegisterLibFunc,helper,dev,,false,go vet,false,TN
+ffi001-registerlibfunc-helper-c,FFI001,RegisterLibFunc,helper,dev,,false,gosec,false,TN
+ffi001-registerlibfunc-crosspkg-v,FFI001,RegisterLibFunc,crosspkg,dev,,true,ffcheck,true,TP
+ffi001-registerlibfunc-crosspkg-v,FFI001,RegisterLibFunc,crosspkg,dev,,true,go vet,false,FN
+ffi001-registerlibfunc-crosspkg-v,FFI001,RegisterLibFunc,crosspkg,dev,,true,gosec,false,FN
+ffi001-registerlibfunc-crosspkg-c,FFI001,RegisterLibFunc,crosspkg,dev,,false,ffcheck,false,TN
+ffi001-registerlibfunc-crosspkg-c,FFI001,RegisterLibFunc,crosspkg,dev,,false,go vet,false,TN
+ffi001-registerlibfunc-crosspkg-c,FFI001,RegisterLibFunc,crosspkg,dev,,false,gosec,false,TN
+ffi002-registerfunc-field-v,FFI002,RegisterFunc,field,dev,,true,ffcheck,true,TP
+ffi002-registerfunc-field-v,FFI002,RegisterFunc,field,dev,,true,go vet,false,FN
+ffi002-registerfunc-field-v,FFI002,RegisterFunc,field,dev,,true,gosec,false,FN
+ffi002-registerfunc-field-c,FFI002,RegisterFunc,field,dev,,false,ffcheck,false,TN
+ffi002-registerfunc-field-c,FFI002,RegisterFunc,field,dev,,false,go vet,false,TN
+ffi002-registerfunc-field-c,FFI002,RegisterFunc,field,dev,,false,gosec,false,TN
+ffi002-registerfunc-helper-v,FFI002,RegisterFunc,helper,dev,,true,ffcheck,true,TP
+ffi002-registerfunc-helper-v,FFI002,RegisterFunc,helper,dev,,true,go vet,false,FN
+ffi002-registerfunc-helper-v,FFI002,RegisterFunc,helper,dev,,true,gosec,false,FN
+ffi002-registerfunc-helper-c,FFI002,RegisterFunc,helper,dev,,false,ffcheck,false,TN
+ffi002-registerfunc-helper-c,FFI002,RegisterFunc,helper,dev,,false,go vet,false,TN
+ffi002-registerfunc-helper-c,FFI002,RegisterFunc,helper,dev,,false,gosec,false,TN
+ffi002-registerfunc-crosspkg-v,FFI002,RegisterFunc,crosspkg,dev,,true,ffcheck,true,TP
+ffi002-registerfunc-crosspkg-v,FFI002,RegisterFunc,crosspkg,dev,,true,go vet,false,FN
+ffi002-registerfunc-crosspkg-v,FFI002,RegisterFunc,crosspkg,dev,,true,gosec,false,FN
+ffi002-registerfunc-crosspkg-c,FFI002,RegisterFunc,crosspkg,dev,,false,ffcheck,false,TN
+ffi002-registerfunc-crosspkg-c,FFI002,RegisterFunc,crosspkg,dev,,false,go vet,false,TN
+ffi002-registerfunc-crosspkg-c,FFI002,RegisterFunc,crosspkg,dev,,false,gosec,false,TN
+ffi002-registerlibfunc-field-v,FFI002,RegisterLibFunc,field,dev,,true,ffcheck,true,TP
+ffi002-registerlibfunc-field-v,FFI002,RegisterLibFunc,field,dev,,true,go vet,false,FN
+ffi002-registerlibfunc-field-v,FFI002,RegisterLibFunc,field,dev,,true,gosec,false,FN
+ffi002-registerlibfunc-field-c,FFI002,RegisterLibFunc,field,dev,,false,ffcheck,false,TN
+ffi002-registerlibfunc-field-c,FFI002,RegisterLibFunc,field,dev,,false,go vet,false,TN
+ffi002-registerlibfunc-field-c,FFI002,RegisterLibFunc,field,dev,,false,gosec,false,TN
+ffi002-registerlibfunc-helper-v,FFI002,RegisterLibFunc,helper,dev,,true,ffcheck,true,TP
+ffi002-registerlibfunc-helper-v,FFI002,RegisterLibFunc,helper,dev,,true,go vet,false,FN
+ffi002-registerlibfunc-helper-v,FFI002,RegisterLibFunc,helper,dev,,true,gosec,false,FN
+ffi002-registerlibfunc-helper-c,FFI002,RegisterLibFunc,helper,dev,,false,ffcheck,false,TN
+ffi002-registerlibfunc-helper-c,FFI002,RegisterLibFunc,helper,dev,,false,go vet,false,TN
+ffi002-registerlibfunc-helper-c,FFI002,RegisterLibFunc,helper,dev,,false,gosec,false,TN
+ffi002-registerlibfunc-crosspkg-v,FFI002,RegisterLibFunc,crosspkg,dev,,true,ffcheck,true,TP
+ffi002-registerlibfunc-crosspkg-v,FFI002,RegisterLibFunc,crosspkg,dev,,true,go vet,false,FN
+ffi002-registerlibfunc-crosspkg-v,FFI002,RegisterLibFunc,crosspkg,dev,,true,gosec,false,FN
+ffi002-registerlibfunc-crosspkg-c,FFI002,RegisterLibFunc,crosspkg,dev,,false,ffcheck,false,TN
+ffi002-registerlibfunc-crosspkg-c,FFI002,RegisterLibFunc,crosspkg,dev,,false,go vet,false,TN
+ffi002-registerlibfunc-crosspkg-c,FFI002,RegisterLibFunc,crosspkg,dev,,false,gosec,false,TN
+ffi003-syscalln-direct-v,FFI003,SyscallN,direct,dev,,true,ffcheck,true,TP
+ffi003-syscalln-direct-v,FFI003,SyscallN,direct,dev,,true,go vet,false,FN
+ffi003-syscalln-direct-v,FFI003,SyscallN,direct,dev,,true,gosec,true,TP
+ffi003-syscalln-direct-c,FFI003,SyscallN,direct,dev,,false,ffcheck,false,TN
+ffi003-syscalln-direct-c,FFI003,SyscallN,direct,dev,,false,go vet,false,TN
+ffi003-syscalln-direct-c,FFI003,SyscallN,direct,dev,,false,gosec,true,FP
+ffi003-syscalln-local-v,FFI003,SyscallN,local,dev,,true,ffcheck,true,TP
+ffi003-syscalln-local-v,FFI003,SyscallN,local,dev,,true,go vet,false,FN
+ffi003-syscalln-local-v,FFI003,SyscallN,local,dev,,true,gosec,true,TP
+ffi003-syscalln-local-c,FFI003,SyscallN,local,dev,,false,ffcheck,false,TN
+ffi003-syscalln-local-c,FFI003,SyscallN,local,dev,,false,go vet,false,TN
+ffi003-syscalln-local-c,FFI003,SyscallN,local,dev,,false,gosec,true,FP
+ffi003-syscalln-field-v,FFI003,SyscallN,field,dev,,true,ffcheck,true,TP
+ffi003-syscalln-field-v,FFI003,SyscallN,field,dev,,true,go vet,false,FN
+ffi003-syscalln-field-v,FFI003,SyscallN,field,dev,,true,gosec,true,TP
+ffi003-syscalln-field-c,FFI003,SyscallN,field,dev,,false,ffcheck,false,TN
+ffi003-syscalln-field-c,FFI003,SyscallN,field,dev,,false,go vet,false,TN
+ffi003-syscalln-field-c,FFI003,SyscallN,field,dev,,false,gosec,true,FP

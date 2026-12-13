@@ -50,7 +50,18 @@ func cmdRQ1(args []string) error {
 		}
 		all[t.Name()] = ws
 	}
-	if err := writeJSON(filepath.Join(*out, "warnings.json"), all); err != nil {
+	// Store paths relative to the suite.
+	rel := map[string][]run.Warning{}
+	for name, ws := range all {
+		rel[name] = []run.Warning{}
+		for _, w := range ws {
+			if r, err := filepath.Rel(root, w.File); err == nil {
+				w.File = filepath.ToSlash(r)
+			}
+			rel[name] = append(rel[name], w)
+		}
+	}
+	if err := writeJSON(filepath.Join(*out, "warnings.json"), rel); err != nil {
 		return err
 	}
 	if err := writeJSON(filepath.Join(*out, "versions.json"), versions); err != nil {
