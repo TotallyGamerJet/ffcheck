@@ -1,0 +1,27 @@
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+,Passthrough,,Cgo,,,
+,sec/op,CI,sec/op,CI,vs base,P
+scalar,2.2345e-07,1%,2.445e-08,1%,-89.06%,p=0.000 n=10
+buffer,2.101e-07,2%,2.8945000000000002e-08,1%,-86.22%,p=0.000 n=10
+struct,1.895e-07,1%,4.742e-08,1%,-74.98%,p=0.000 n=10
+callback,3.9265e-07,1%,5.9570000000000003e-08,1%,-84.83%,p=0.000 n=10
+geomean,2.431113902484815e-07,,3.760195209364737e-08,,-84.53%,
+
+,Passthrough,,Cgo,,,
+,B/op,CI,B/op,CI,vs base,P
+scalar,72,0%,0,0%,-100.00%,p=0.000 n=10
+buffer,64,0%,0,0%,-100.00%,p=0.000 n=10
+struct,32,0%,0,0%,-100.00%,p=0.000 n=10
+callback,104,0%,0,0%,-100.00%,p=0.000 n=10
+geomean,62.57832681079972,,,,?,
+
+,Passthrough,,Cgo,,,
+,allocs/op,CI,allocs/op,CI,vs base,P
+scalar,4,0%,0,0%,-100.00%,p=0.000 n=10
+buffer,3,0%,0,0%,-100.00%,p=0.000 n=10
+struct,2,0%,0,0%,-100.00%,p=0.000 n=10
+callback,6,0%,0,0%,-100.00%,p=0.000 n=10
+geomean,3.464101615137754,,,,?,

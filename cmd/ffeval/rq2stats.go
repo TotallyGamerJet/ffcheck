@@ -77,7 +77,7 @@ func cmdRQ2Stats(args []string) error {
 					}
 					rows = append(rows, row{measure: measure, sig: sig, a: a, b: b,
 						medA: stats.Median(xa), medB: stats.Median(xb), a12: stats.A12(xb, xa),
-						p: stats.MannWhitney(xa, xb), driftA: stats.Drifts(sa.ns), driftB: stats.Drifts(sb.ns)})
+						p: stats.MannWhitney(xa, xb), driftA: stats.Drifts(xa), driftB: stats.Drifts(xb)})
 				}
 			}
 		}

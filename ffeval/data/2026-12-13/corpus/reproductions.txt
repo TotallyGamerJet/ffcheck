@@ -1,0 +1,9 @@
+    repro_test.go:66: RESULT TestPrepCifGlobalDescriptors violation=false
+    repro_test.go:83: RESULT TestCallParameterAddresses violation=true
+    repro_test.go:97: RESULT TestCallHandleAndLocal violation=true
+    repro_test.go:104: RESULT TestEmptyStructOutParam violation=false
+    repro_test.go:120: RESULT TestFieldAddress violation=true
+    repro_test.go:133: RESULT TestChannelAddress violation=true
+    repro_test.go:159: RESULT TestFieldAddressAsCgoChecksIt/whole-allocation violation=true
+    repro_test.go:160: RESULT TestFieldAddressAsCgoChecksIt/field-only violation=false
+ok  	ffcheck/ffeval/repro	0.214s

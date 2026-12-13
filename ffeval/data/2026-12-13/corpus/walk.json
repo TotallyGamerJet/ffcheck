@@ -1,0 +1,1008 @@
+[
+ {
+  "path": "github.com/sixnineone/meui-render-sdlgpu",
+  "version": "v0.2.7",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/sixnineone/meui-render-sdlgpu"
+  ]
+ },
+ {
+  "path": "github.com/badhex/go-steamworks",
+  "version": "v1.64.3",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/badhex/go-steamworks"
+  ]
+ },
+ {
+  "path": "github.com/banditmoscow1337/moho",
+  "version": "v0.7.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/banditmoscow1337/moho"
+  ]
+ },
+ {
+  "path": "github.com/neo4j/ontology-graph-spec/go",
+  "version": "v1.0.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/neo4j/ontology-graph-spec/go/internal/bridge"
+  ]
+ },
+ {
+  "path": "github.com/Sn0wo2/caelum",
+  "version": "v0.7.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/Sn0wo2/caelum/internal/native"
+  ]
+ },
+ {
+  "path": "github.com/moxcomic/go-webview",
+  "version": "v0.0.0-20260607144546-7391706e06ab",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/moxcomic/go-webview"
+  ]
+ },
+ {
+  "path": "github.com/arixbit/mygo-screenshot",
+  "version": "v0.1.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/arixbit/mygo-screenshot"
+  ]
+ },
+ {
+  "path": "github.com/dewebprotocol/malt-core/accelerators/cuda",
+  "version": "v0.0.0-20261211134327-22a7bfea8481",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/dewebprotocol/malt-core/accelerators/cuda"
+  ]
+ },
+ {
+  "path": "github.com/ThiraSoft/golem",
+  "version": "v0.51.3",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/ThiraSoft/golem/vk"
+  ]
+ },
+ {
+  "path": "github.com/yibaiba/hideck",
+  "version": "v0.0.0-20261207120405-d10d7769a7dc",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/yibaiba/hideck/internal/audiotranscode",
+   "github.com/yibaiba/hideck/internal/pcsc"
+  ]
+ },
+ {
+  "path": "github.com/xdarkicex/rnxa",
+  "version": "v1.1.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/xdarkicex/rnxa/internal/compute/mps"
+  ]
+ },
+ {
+  "path": "github.com/ekesti/scarf",
+  "version": "v0.1.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/ekesti/scarf/runtime"
+  ]
+ },
+ {
+  "path": "github.com/EpicGames/lore-go",
+  "version": "v0.15.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/EpicGames/lore-go/native"
+  ]
+ },
+ {
+  "path": "github.com/PetrGuan/sayaka/bindings/go",
+  "version": "v0.0.0-20261019143537-e1d11bd82042",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/PetrGuan/sayaka/bindings/go/sayaka"
+  ]
+ },
+ {
+  "path": "github.com/londek/ipadecrypt",
+  "version": "v0.9.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/londek/ipadecrypt/internal/sap/unicorn"
+  ]
+ },
+ {
+  "path": "github.com/vladimirvivien/litertlm-go",
+  "version": "v0.8.6",
+  "status": "no_purego_call"
+ },
+ {
+  "path": "github.com/egidinas/signalforge",
+  "version": "v0.2.4",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/egidinas/signalforge/hdf5"
+  ]
+ },
+ {
+  "path": "github.com/FlameInTheDark/cactus-go",
+  "version": "v1.0.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/FlameInTheDark/cactus-go/internal/engine"
+  ]
+ },
+ {
+  "path": "github.com/kvinck/gostreamdock",
+  "version": "v0.0.0-20260215190214-13a3a35037de",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/kvinck/gostreamdock/transport"
+  ]
+ },
+ {
+  "path": "gitlab.nuclearinstruments.eu/public-repo/dt5800/dt5800-sdk/sdk/go",
+  "version": "v1.0.3",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "gitlab.nuclearinstruments.eu/public-repo/dt5800/dt5800-sdk/sdk/go"
+  ]
+ },
+ {
+  "path": "gitlab.com/terryp/libnerd_font/clients/go",
+  "version": "v0.2.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "gitlab.com/terryp/libnerd_font/clients/go"
+  ]
+ },
+ {
+  "path": "github.com/redpanda-data/connect/v4",
+  "version": "v4.123.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/redpanda-data/connect/v4/internal/impl/ffi/impl"
+  ]
+ },
+ {
+  "path": "github.com/scotticad/scotticad",
+  "version": "v0.4.0",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/scotticad/scotticad/pkg/gl",
+   "github.com/scotticad/scotticad/pkg/window"
+  ]
+ },
+ {
+  "path": "github.com/enclava-labs/confidential-inference-sdk/bindings/go",
+  "version": "v0.0.0-20261213130322-57c618ccc838",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/enclava-labs/confidential-inference-sdk/bindings/go"
+  ]
+ },
+ {
+  "path": "github.com/dlsniper/speech-cpp-go",
+  "version": "v0.11.3",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/dlsniper/speech-cpp-go/pkg/loader",
+   "github.com/dlsniper/speech-cpp-go/pkg/speech"
+  ]
+ },
+ {
+  "path": "github.com/f0reth/go-heic",
+  "version": "v0.0.0-20260613103705-6b0e1faa4f44",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/f0reth/go-heic"
+  ]
+ },
+ {
+  "path": "go.hasen.dev/shirei/behavior_test",
+  "version": "v0.10.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "go.hasen.dev/shirei/behavior_test/popup-windows"
+  ]
+ },
+ {
+  "path": "github.com/go-vgo/robotgo",
+  "version": "v1.3.9",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/go-vgo/robotgo/darwin"
+  ]
+ },
+ {
+  "path": "github.com/kawai-network/TTS.cpp/bindings/go",
+  "version": "v0.1.4",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/kawai-network/TTS.cpp/bindings/go"
+  ]
+ },
+ {
+  "path": "github.com/maitredede/plutogo",
+  "version": "v0.0.0-20250929030303-46ab1dde668c",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/maitredede/plutogo/purego"
+  ]
+ },
+ {
+  "path": "github.com/Rosca75/heic",
+  "version": "v0.4.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/Rosca75/heic"
+  ]
+ },
+ {
+  "path": "github.com/tmc/mlx-go",
+  "version": "v0.1.3",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/tmc/mlx-go/internal/clangcalls",
+   "github.com/tmc/mlx-go/internal/mlxpurego"
+  ]
+ },
+ {
+  "path": "github.com/new-world-tools/go-oodle",
+  "version": "v0.3.0",
+  "status": "build_failed",
+  "reason": "# github.com/new-world-tools/go-oodle"
+ },
+ {
+  "path": "github.com/zhgqiang/sdk-go/v4",
+  "version": "v4.0.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/zhgqiang/sdk-go/v4/driver/license"
+  ]
+ },
+ {
+  "path": "github.com/nicko170/aiproxy",
+  "version": "v0.7.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/nicko170/aiproxy/internal/privacy/onnxrt",
+   "github.com/nicko170/aiproxy/internal/privacy/onnxrt/internal/api/v23"
+  ]
+ },
+ {
+  "path": "github.com/j4crev/rodedb/bindings/go",
+  "version": "v0.2.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/j4crev/rodedb/bindings/go"
+  ]
+ },
+ {
+  "path": "github.com/rcarmo/go-joker/v42",
+  "version": "v42.13.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/rcarmo/go-joker/v42/std/ffi"
+  ]
+ },
+ {
+  "path": "github.com/frostyard/frostui",
+  "version": "v0.11.0",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/frostyard/frostui"
+  ]
+ },
+ {
+  "path": "github.com/leeineian/kokoro",
+  "version": "v0.0.0-20260925101726-7a2b2fb0dfdd",
+  "status": "no_purego_call"
+ },
+ {
+  "path": "github.com/oskoi/amelie-go",
+  "version": "v0.11.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/oskoi/amelie-go/native"
+  ]
+ },
+ {
+  "path": "github.com/lixenwraith/terminal/window",
+  "version": "v0.12.0",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/lixenwraith/terminal/window"
+  ]
+ },
+ {
+  "path": "github.com/EdiFabric/edifabric-go-bindings",
+  "version": "v1.2.2",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/EdiFabric/edifabric-go-bindings"
+  ]
+ },
+ {
+  "path": "github.com/thecoooler/blitz-client",
+  "version": "v0.2.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/thecoooler/blitz-client/game"
+  ]
+ },
+ {
+  "path": "github.com/DataDog/go-libddwaf/v2",
+  "version": "v2.4.2",
+  "status": "no_purego_call"
+ },
+ {
+  "path": "github.com/millken/go/rgfw",
+  "version": "v0.0.0-20251027110334-6b451232f866",
+  "status": "no_purego_call"
+ },
+ {
+  "path": "github.com/orneryd/nornicdb",
+  "version": "v1.5.4",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/orneryd/nornicdb/pkg/gpu/vulkan"
+  ]
+ },
+ {
+  "path": "github.com/cloudkucooland/SmartAlac",
+  "version": "v0.0.0-20261026135945-a17388327010",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/cloudkucooland/SmartAlac/pkg/cdio",
+   "github.com/cloudkucooland/SmartAlac/pkg/mb5"
+  ]
+ },
+ {
+  "path": "github.com/wxxb789/passquest",
+  "version": "v0.15.2",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/wxxb789/passquest/internal/desktop"
+  ]
+ },
+ {
+  "path": "github.com/kentik/scrapligo/v2",
+  "version": "v2.0.0-rc.20",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/kentik/scrapligo/v2/ffi"
+  ]
+ },
+ {
+  "path": "github.com/garden-co/jazz/packages/jazz-go/v2",
+  "version": "v2.0.0-beta.9",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/garden-co/jazz/packages/jazz-go/v2"
+  ]
+ },
+ {
+  "path": "gitlab.com/phpboyscout/scatha",
+  "version": "v0.0.0-20261213003342-0f0d0769d15a",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "gitlab.com/phpboyscout/scatha/internal/goxla/clib",
+   "gitlab.com/phpboyscout/scatha/internal/goxla/pjrt"
+  ]
+ },
+ {
+  "path": "github.com/r266-tech/wechat-cli",
+  "version": "v1.6.21",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/r266-tech/wechat-cli/internal/wcdb"
+  ]
+ },
+ {
+  "path": "github.com/gen2brain/jpegxl",
+  "version": "v0.6.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/gen2brain/jpegxl"
+  ]
+ },
+ {
+  "path": "github.com/tmc/lib/lldb",
+  "version": "v0.0.0-20261212024602-aac10e4d743a",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/tmc/lib/lldb"
+  ]
+ },
+ {
+  "path": "github.com/sailry/sailry-harness",
+  "version": "v0.5.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/sailry/sailry-harness/internal/core",
+   "github.com/sailry/sailry-harness/internal/desktop/live",
+   "github.com/sailry/sailry-harness/internal/localmodels/decision",
+   "github.com/sailry/sailry-harness/internal/localmodels/onnx",
+   "github.com/sailry/sailry-harness/internal/node/computer",
+   "github.com/sailry/sailry-harness/internal/node/fswatch",
+   "github.com/sailry/sailry-harness/internal/node/host",
+   "github.com/sailry/sailry-harness/internal/node/power",
+   "github.com/sailry/sailry-harness/internal/node/process",
+   "github.com/sailry/sailry-harness/internal/node/web",
+   "github.com/sailry/sailry-harness/internal/speech",
+   "github.com/sailry/sailry-harness/internal/speech/capture",
+   "github.com/sailry/sailry-harness/internal/turso"
+  ]
+ },
+ {
+  "path": "github.com/johejo/go-zstd",
+  "version": "v0.0.0-20241009141342-ee2d11ef3c24",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/johejo/go-zstd"
+  ]
+ },
+ {
+  "path": "github.com/movsb/fbiw",
+  "version": "v0.0.0-20261122140115-f96beee22766",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/movsb/fbiw/internal/canvas/gpu/gles"
+  ]
+ },
+ {
+  "path": "github.com/c4pt0r/pfs/pfs-server",
+  "version": "v0.0.0-20251117033850-e948ea5177e9",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/c4pt0r/pfs/pfs-server/pkg/plugin/loader"
+  ]
+ },
+ {
+  "path": "github.com/ikasoba/saka",
+  "version": "v0.1.3",
+  "status": "build_failed",
+  "reason": "# github.com/ikasoba/saka/treesitter"
+ },
+ {
+  "path": "github.com/kasuganosora/ui",
+  "version": "v0.4.6",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/kasuganosora/ui/font/freetype",
+   "github.com/kasuganosora/ui/platform/darwin",
+   "github.com/kasuganosora/ui/render/metal",
+   "github.com/kasuganosora/ui/render/vulkan"
+  ]
+ },
+ {
+  "path": "github.com/chdb-io/chdb-go/v2",
+  "version": "v2.4.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/chdb-io/chdb-go/v2/chdb-purego"
+  ]
+ },
+ {
+  "path": "github.com/nickheyer/icebath",
+  "version": "v1.2.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/nickheyer/icebath/cmd/icebath",
+   "github.com/nickheyer/icebath/pkg/gateway",
+   "github.com/nickheyer/icebath/pkg/internal/msalruntime",
+   "github.com/nickheyer/icebath/pkg/provider",
+   "github.com/nickheyer/icebath/pkg/selfupdate",
+   "github.com/nickheyer/icebath/pkg/utils/cpython",
+   "github.com/nickheyer/icebath/pkg/utils/dl"
+  ]
+ },
+ {
+  "path": "github.com/guigui-gui/guigui",
+  "version": "v0.1.0",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/guigui-gui/guigui/clipboard"
+  ]
+ },
+ {
+  "path": "github.com/pjstein/purego-sqlite",
+  "version": "v0.1.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/pjstein/purego-sqlite/sqlite3"
+  ]
+ },
+ {
+  "path": "github.com/housegate/rewriter-go",
+  "version": "v0.25.0",
+  "status": "no_purego_call"
+ },
+ {
+  "path": "github.com/aizu-hiroki/spire-plugin-node-attestor-x509pop-pkcs11",
+  "version": "v0.2.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/aizu-hiroki/spire-plugin-node-attestor-x509pop-pkcs11/internal/pkcs11"
+  ]
+ },
+ {
+  "path": "github.com/stubbedev/lys",
+  "status": "download_failed",
+  "reason": "github.com/stubbedev/lys@v0.5.4: verifying go.mod: using key sum.golang.org+c987407f: github.com/stubbedev/lys@v0.5.4/go.mod: reading https://sum.golang.org/lookup/github.com/stubbedev/lys@v0.5.4: 404 Not Found"
+ },
+ {
+  "path": "github.com/qubicDB/qubicdb",
+  "version": "v1.0.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/qubicDB/qubicdb/pkg/vector"
+  ]
+ },
+ {
+  "path": "github.com/cloudkucooland/go-bme",
+  "version": "v0.0.0-20251031021743-96542ceb178d",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/cloudkucooland/go-bme"
+  ]
+ },
+ {
+  "path": "go.minekube.com/geyserlite",
+  "version": "v0.7.7",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "go.minekube.com/geyserlite"
+  ]
+ },
+ {
+  "path": "github.com/nascent-tech/memless-go",
+  "version": "v0.4.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/nascent-tech/memless-go"
+  ]
+ },
+ {
+  "path": "github.com/xDarkicex/librallama.cpp",
+  "version": "v0.0.0-20260609003139-9fe0e2e51ffa",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/xDarkicex/librallama.cpp"
+  ]
+ },
+ {
+  "path": "github.com/pkvartsianyi/spatio/bindings/go",
+  "version": "v0.4.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/pkvartsianyi/spatio/bindings/go"
+  ]
+ },
+ {
+  "path": "github.com/shota3506/onnxruntime-purego",
+  "version": "v0.0.0-20260315223538-8db8bd7424b2",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/shota3506/onnxruntime-purego/genai/internal/api",
+   "github.com/shota3506/onnxruntime-purego/onnxruntime",
+   "github.com/shota3506/onnxruntime-purego/onnxruntime/internal/api/v23"
+  ]
+ },
+ {
+  "path": "github.com/goexlib/cgo",
+  "version": "v0.1.2",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/goexlib/cgo"
+  ]
+ },
+ {
+  "path": "github.com/baibanzz/jdk",
+  "version": "v0.0.0-20260913052345-eed7596fb979",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/baibanzz/jdk/core/internal/dll"
+  ]
+ },
+ {
+  "path": "github.com/tangoui/tango",
+  "version": "v0.8.3",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/tangoui/tango/examples/a11y-demo",
+   "github.com/tangoui/tango/examples/inputmethod/smoke",
+   "github.com/tangoui/tango/internal/platform/darwin",
+   "github.com/tangoui/tango/internal/platform/darwin/internal/smokecanvas",
+   "github.com/tangoui/tango/internal/platform/darwin/internal/smokemetal",
+   "github.com/tangoui/tango/internal/render/gpu/gl",
+   "github.com/tangoui/tango/internal/render/gpu/metal",
+   "github.com/tangoui/tango/internal/render/quartz",
+   "github.com/tangoui/tango/internal/uithread",
+   "github.com/tangoui/tango/macoslite",
+   "github.com/tangoui/tango/ui/text",
+   "github.com/tangoui/tango/video/internal/mpv"
+  ]
+ },
+ {
+  "path": "github.com/duplicants-ai/ebiten",
+  "version": "v1.0.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/duplicants-ai/ebiten/internal/gamepad",
+   "github.com/duplicants-ai/ebiten/internal/graphicsdriver/metal/ca",
+   "github.com/duplicants-ai/ebiten/internal/graphicsdriver/metal/mtl",
+   "github.com/duplicants-ai/ebiten/internal/graphicsdriver/opengl/gl"
+  ]
+ },
+ {
+  "path": "github.com/belluikit/oto/v3",
+  "version": "v3.6.0-bellui.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/belluikit/oto/v3"
+  ]
+ },
+ {
+  "path": "github.com/guowei-gong/steamkit-go",
+  "version": "v0.0.0-20260130100420-288cd4aef8cd",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/guowei-gong/steamkit-go/internal/purego"
+  ]
+ },
+ {
+  "path": "github.com/jiva-studio/numen/libs/core",
+  "version": "v0.0.0-20261110004100-ea25ac5fb7de",
+  "status": "build_failed",
+  "reason": "port/pluginport/plugin.go:9:2: github.com/jiva-studio/numen/libs/notes@v0.0.0: replacement directory ../notes does not exist"
+ },
+ {
+  "path": "metal3d.org/purego/gtk4",
+  "version": "v0.8.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "metal3d.org/purego/gtk4",
+   "metal3d.org/purego/gtk4/gtk",
+   "metal3d.org/purego/gtk4/internal/girgen"
+  ]
+ },
+ {
+  "path": "github.com/Iotatg/gotdbot",
+  "version": "v0.14.3",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/Iotatg/gotdbot/internal/tdjson"
+  ]
+ },
+ {
+  "path": "github.com/SyngUp/amcore-hiro-go/player",
+  "version": "v1.3.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/SyngUp/amcore-hiro-go/player/audio"
+  ]
+ },
+ {
+  "path": "github.com/bronystylecrazy/go-hikrobot-sdk",
+  "version": "v0.1.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/bronystylecrazy/go-hikrobot-sdk"
+  ]
+ },
+ {
+  "path": "github.com/jc-lab/go-sciter",
+  "version": "v0.0.0-20240726022646-d5b96ebf7a00",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/jc-lab/go-sciter"
+  ]
+ },
+ {
+  "path": "github.com/bug7a/ozdenui-go",
+  "version": "v0.2.5",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/bug7a/ozdenui-go"
+  ]
+ },
+ {
+  "path": "github.com/malivvan/webkitgtk",
+  "version": "v0.1.1",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/malivvan/webkitgtk"
+  ]
+ },
+ {
+  "path": "github.com/roffe/gocan/v2",
+  "version": "v2.3.0",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/roffe/gocan/v2/pkg/canlib",
+   "github.com/roffe/gocan/v2/pkg/passthru"
+  ]
+ },
+ {
+  "path": "github.com/daniel-sullivan/go-mediatoolkit",
+  "version": "v1.4.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/daniel-sullivan/go-mediatoolkit/codec/hwaccel",
+   "github.com/daniel-sullivan/go-mediatoolkit/devices"
+  ]
+ },
+ {
+  "path": "git.maze.io/beatglow/sendspin",
+  "version": "v0.3.2",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "git.maze.io/beatglow/sendspin/internal/alsa"
+  ]
+ },
+ {
+  "path": "github.com/ElMostafaIdrassi/goscard",
+  "version": "v1.0.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/ElMostafaIdrassi/goscard"
+  ]
+ },
+ {
+  "path": "github.com/Licoy/sshyard",
+  "version": "v1.12.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/Licoy/sshyard/internal/awake",
+   "github.com/Licoy/sshyard/internal/keychain"
+  ]
+ },
+ {
+  "path": "github.com/hoophq/alcatraz/pfilter",
+  "version": "v0.23.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/hoophq/alcatraz/pfilter"
+  ]
+ },
+ {
+  "path": "github.com/ltaoo/velo",
+  "version": "v1.2.2",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/ltaoo/velo/webview/cocoa"
+  ]
+ },
+ {
+  "path": "github.com/mehdi-shokohi/cuda-ir.go",
+  "version": "v0.0.0-20261016193736-f718fff3d841",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/mehdi-shokohi/cuda-ir.go/host"
+  ]
+ },
+ {
+  "path": "github.com/christerso/sdl3",
+  "version": "v0.0.0-20260618154120-50b40ebd9142",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/christerso/sdl3"
+  ]
+ },
+ {
+  "path": "github.com/m7medVision/docstomd-go/ocr",
+  "version": "v0.0.0-20261211175836-32c13e8c5bf4",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/m7medVision/docstomd-go/ocr/internal/computeonnx/internal/ort"
+  ]
+ },
+ {
+  "path": "github.com/dcalsky/best-harness-go",
+  "version": "v0.1.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/dcalsky/best-harness-go/internal/fff"
+  ]
+ },
+ {
+  "path": "github.com/hajimehoshi/go-steamworks",
+  "version": "v0.0.0-20261103105915-3c9223e7e328",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/hajimehoshi/go-steamworks"
+  ]
+ },
+ {
+  "path": "github.com/envsh/toxera/fedkey",
+  "version": "v0.0.0-20261013132025-1a8b63281554",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/envsh/toxera/fedkey"
+  ]
+ },
+ {
+  "path": "github.com/Star-Plus/Carbon.Lab/ffi/golang",
+  "version": "v0.0.0-20260727184034-f41135149852",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/Star-Plus/Carbon.Lab/ffi/golang/internal/loader"
+  ]
+ },
+ {
+  "path": "github.com/ironpark/wasmtime-pure-go",
+  "version": "v0.51.4",
+  "status": "no_purego_call"
+ },
+ {
+  "path": "github.com/DIYgod/pinky",
+  "version": "v0.0.0-20261213052227-34adcbf6dea5",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/DIYgod/pinky/internal/awake",
+   "github.com/DIYgod/pinky/internal/h264enc",
+   "github.com/DIYgod/pinky/internal/ocr",
+   "github.com/DIYgod/pinky/internal/secret",
+   "github.com/DIYgod/pinky/internal/video"
+  ]
+ },
+ {
+  "path": "gitlab.com/noxtra/ackstile",
+  "version": "v1.0.0",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "gitlab.com/noxtra/ackstile/internal/auth"
+  ]
+ },
+ {
+  "path": "tractor.dev/toolkit-go/desktop",
+  "version": "v0.0.0-20250103001615-9a6753936c19",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "tractor.dev/toolkit-go/desktop/linux"
+  ]
+ },
+ {
+  "path": "github.com/smartcard-go/pcsc",
+  "version": "v0.0.2",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/smartcard-go/pcsc/internal/scard"
+  ]
+ },
+ {
+  "path": "github.com/simpleble/simplegoble",
+  "version": "v1.5.1",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/simpleble/simplegoble/internal/bindings"
+  ]
+ },
+ {
+  "path": "github.com/seasonjs/sqlite3",
+  "version": "v0.0.0-20231214100144-cb542a7b202c",
+  "status": "included",
+  "target": "darwin/arm64",
+  "packages": [
+   "github.com/seasonjs/sqlite3"
+  ]
+ },
+ {
+  "path": "github.com/ryungmin/go-udev/v2",
+  "version": "v2.0.2",
+  "status": "included",
+  "target": "linux/amd64",
+  "packages": [
+   "github.com/ryungmin/go-udev/v2"
+  ]
+ }
+]

@@ -1,0 +1,751 @@
+{
+ "git.maze.io/beatglow/sendspin": null,
+ "github.com/DIYgod/pinky": null,
+ "github.com/EdiFabric/edifabric-go-bindings": null,
+ "github.com/ElMostafaIdrassi/goscard": null,
+ "github.com/EpicGames/lore-go": null,
+ "github.com/FlameInTheDark/cactus-go": null,
+ "github.com/Iotatg/gotdbot": null,
+ "github.com/Licoy/sshyard": null,
+ "github.com/PetrGuan/sayaka/bindings/go": null,
+ "github.com/Rosca75/heic": [
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 56,
+   "end_line": 56,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifContextGetPrimaryImageHandle (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 103,
+   "end_line": 103,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifDecodeImage (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 222,
+   "end_line": 222,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifContextGetPrimaryImageHandle (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 239,
+   "end_line": 239,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer () to native code through heifImageHandleGetThumbnail (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 286,
+   "end_line": 286,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifDecodeImage (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 56,
+   "end_line": 56,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifContextGetPrimaryImageHandle (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 103,
+   "end_line": 103,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifDecodeImage (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 222,
+   "end_line": 222,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifContextGetPrimaryImageHandle (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 239,
+   "end_line": 239,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer () to native code through heifImageHandleGetThumbnail (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 286,
+   "end_line": 286,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifDecodeImage (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/Sn0wo2/caelum": null,
+ "github.com/Star-Plus/Carbon.Lab/ffi/golang": null,
+ "github.com/SyngUp/amcore-hiro-go/player": [
+  {
+   "tool": "ffcheck",
+   "file": "audio/output_darwin.go",
+   "line": 247,
+   "end_line": 247,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 7 passes Go memory that contains an unpinned Go pointer (.bufs, .free) to native code through audioQueueNewOutput (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "audio/output_darwin.go",
+   "line": 247,
+   "end_line": 247,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 7 passes Go memory that contains an unpinned Go pointer (.bufs, .free) to native code through audioQueueNewOutput (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/ThiraSoft/golem": null,
+ "github.com/aizu-hiroki/spire-plugin-node-attestor-x509pop-pkcs11": null,
+ "github.com/arixbit/mygo-screenshot": null,
+ "github.com/badhex/go-steamworks": null,
+ "github.com/baibanzz/jdk": null,
+ "github.com/banditmoscow1337/moho": null,
+ "github.com/belluikit/oto/v3": null,
+ "github.com/bronystylecrazy/go-hikrobot-sdk": null,
+ "github.com/bug7a/ozdenui-go": null,
+ "github.com/c4pt0r/pfs/pfs-server": null,
+ "github.com/chdb-io/chdb-go/v2": null,
+ "github.com/christerso/sdl3": null,
+ "github.com/cloudkucooland/SmartAlac": null,
+ "github.com/cloudkucooland/go-bme": null,
+ "github.com/daniel-sullivan/go-mediatoolkit": null,
+ "github.com/dcalsky/best-harness-go": null,
+ "github.com/dewebprotocol/malt-core/accelerators/cuda": null,
+ "github.com/dlsniper/speech-cpp-go": null,
+ "github.com/duplicants-ai/ebiten": null,
+ "github.com/egidinas/signalforge": null,
+ "github.com/ekesti/scarf": null,
+ "github.com/enclava-labs/confidential-inference-sdk/bindings/go": null,
+ "github.com/envsh/toxera/fedkey": null,
+ "github.com/f0reth/go-heic": [
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 50,
+   "end_line": 50,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifContextGetPrimaryImageHandle (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 97,
+   "end_line": 97,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifDecodeImage (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 50,
+   "end_line": 50,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifContextGetPrimaryImageHandle (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "decode_dynamic.go",
+   "line": 97,
+   "end_line": 97,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 2 passes Go memory that contains an unpinned Go pointer () to native code through heifDecodeImage (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/frostyard/frostui": null,
+ "github.com/garden-co/jazz/packages/jazz-go/v2": null,
+ "github.com/gen2brain/jpegxl": null,
+ "github.com/go-vgo/robotgo": null,
+ "github.com/goexlib/cgo": null,
+ "github.com/guigui-gui/guigui": null,
+ "github.com/guowei-gong/steamkit-go": null,
+ "github.com/hajimehoshi/go-steamworks": null,
+ "github.com/hoophq/alcatraz/pfilter": null,
+ "github.com/j4crev/rodedb/bindings/go": null,
+ "github.com/jc-lab/go-sciter": null,
+ "github.com/johejo/go-zstd": null,
+ "github.com/kasuganosora/ui": null,
+ "github.com/kawai-network/TTS.cpp/bindings/go": null,
+ "github.com/kentik/scrapligo/v2": null,
+ "github.com/kvinck/gostreamdock": null,
+ "github.com/lixenwraith/terminal/window": null,
+ "github.com/londek/ipadecrypt": [
+  {
+   "tool": "ffcheck",
+   "file": "internal/sap/unicorn/engine.go",
+   "line": 123,
+   "end_line": 123,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer (.closeDone) to native code through open (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/ltaoo/velo": null,
+ "github.com/m7medVision/docstomd-go/ocr": null,
+ "github.com/maitredede/plutogo": [
+  {
+   "tool": "ffcheck",
+   "file": "purego/libcreate.go",
+   "line": 22,
+   "end_line": 22,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libcreate.go",
+   "line": 34,
+   "end_line": 34,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagemargins.go",
+   "line": 20,
+   "end_line": 20,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagesize.go",
+   "line": 18,
+   "end_line": 18,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagesize.go",
+   "line": 36,
+   "end_line": 36,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagesize.go",
+   "line": 47,
+   "end_line": 47,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libcreate.go",
+   "line": 22,
+   "end_line": 22,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libcreate.go",
+   "line": 34,
+   "end_line": 34,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagemargins.go",
+   "line": 20,
+   "end_line": 20,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagesize.go",
+   "line": 18,
+   "end_line": 18,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagesize.go",
+   "line": 36,
+   "end_line": 36,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "purego/libgetpagesize.go",
+   "line": 47,
+   "end_line": 47,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/malivvan/webkitgtk": null,
+ "github.com/mehdi-shokohi/cuda-ir.go": null,
+ "github.com/movsb/fbiw": [
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 236,
+   "end_line": 236,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through initColorPipeline (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 239,
+   "end_line": 239,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through initFramebuffer (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 240,
+   "end_line": 240,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 244,
+   "end_line": 244,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 247,
+   "end_line": 247,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through initMaskPipeline (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 248,
+   "end_line": 248,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 252,
+   "end_line": 252,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 236,
+   "end_line": 236,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through initColorPipeline (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 239,
+   "end_line": 239,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through initFramebuffer (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 240,
+   "end_line": 240,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 244,
+   "end_line": 244,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 247,
+   "end_line": 247,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through initMaskPipeline (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 248,
+   "end_line": 248,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "internal/canvas/gpu/gles/linux.go",
+   "line": 252,
+   "end_line": 252,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 1 passes Go memory that contains an unpinned Go pointer (.closePlatform, .imageTextures, .maskGlyphs, .swapBuffers) to native code through releaseGLResources (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/moxcomic/go-webview": null,
+ "github.com/nascent-tech/memless-go": null,
+ "github.com/neo4j/ontology-graph-spec/go": null,
+ "github.com/nickheyer/icebath": null,
+ "github.com/nicko170/aiproxy": null,
+ "github.com/orneryd/nornicdb": [
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 372,
+   "end_line": 372,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkCreateDescriptorPool (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 388,
+   "end_line": 388,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkAllocateDescriptorSets (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 405,
+   "end_line": 405,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkAllocateDescriptorSets (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 422,
+   "end_line": 422,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkAllocateCommandBuffers (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 372,
+   "end_line": 372,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkCreateDescriptorPool (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 388,
+   "end_line": 388,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkAllocateDescriptorSets (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 405,
+   "end_line": 405,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkAllocateDescriptorSets (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "pkg/gpu/vulkan/compute.go",
+   "line": 422,
+   "end_line": 422,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 3 passes Go memory that contains an unpinned Go pointer (.pipelines) to native code through vkAllocateCommandBuffers (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/oskoi/amelie-go": [
+  {
+   "tool": "ffcheck",
+   "file": "native/native.go",
+   "line": 173,
+   "end_line": 173,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 6 passes Go memory that contains an unpinned Go pointer () to native code through amelie_execute (purego.RegisterLibFunc binding); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/pjstein/purego-sqlite": null,
+ "github.com/pkvartsianyi/spatio/bindings/go": null,
+ "github.com/qubicDB/qubicdb": null,
+ "github.com/r266-tech/wechat-cli": null,
+ "github.com/rcarmo/go-joker/v42": null,
+ "github.com/redpanda-data/connect/v4": null,
+ "github.com/roffe/gocan/v2": null,
+ "github.com/ryungmin/go-udev/v2": null,
+ "github.com/sailry/sailry-harness": null,
+ "github.com/scotticad/scotticad": null,
+ "github.com/seasonjs/sqlite3": null,
+ "github.com/shota3506/onnxruntime-purego": null,
+ "github.com/simpleble/simplegoble": null,
+ "github.com/sixnineone/meui-render-sdlgpu": null,
+ "github.com/smartcard-go/pcsc": null,
+ "github.com/tangoui/tango": null,
+ "github.com/thecoooler/blitz-client": null,
+ "github.com/tmc/lib/lldb": null,
+ "github.com/tmc/mlx-go": null,
+ "github.com/wxxb789/passquest": null,
+ "github.com/xDarkicex/librallama.cpp": [
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 156,
+   "end_line": 156,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 171,
+   "end_line": 171,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 179,
+   "end_line": 179,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 193,
+   "end_line": 193,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 205,
+   "end_line": 205,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 219,
+   "end_line": 219,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 231,
+   "end_line": 231,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 245,
+   "end_line": 245,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 253,
+   "end_line": 253,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 267,
+   "end_line": 267,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 275,
+   "end_line": 275,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 289,
+   "end_line": 289,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 297,
+   "end_line": 297,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 310,
+   "end_line": 310,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 156,
+   "end_line": 156,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 171,
+   "end_line": 171,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1], [2]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 179,
+   "end_line": 179,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 193,
+   "end_line": 193,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 205,
+   "end_line": 205,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 219,
+   "end_line": 219,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 231,
+   "end_line": 231,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 245,
+   "end_line": 245,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 253,
+   "end_line": 253,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 267,
+   "end_line": 267,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 275,
+   "end_line": 275,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 289,
+   "end_line": 289,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0], [1]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 297,
+   "end_line": 297,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 5 passes Go memory that contains an unpinned Go pointer ([0]) to native code through PrepCif (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  },
+  {
+   "tool": "ffcheck",
+   "file": "ffi.go",
+   "line": 310,
+   "end_line": 310,
+   "rule_id": "FFI001",
+   "message": "FFI001: argument 4 passes Go memory that contains an unpinned Go pointer ([0]) to native code through Call (function that passes its argument to native code); pin the nested pointer with runtime.Pinner before the call"
+  }
+ ],
+ "github.com/xdarkicex/rnxa": null,
+ "github.com/yibaiba/hideck": null,
+ "github.com/zhgqiang/sdk-go/v4": null,
+ "gitlab.com/noxtra/ackstile": null,
+ "gitlab.com/phpboyscout/scatha": null,
+ "gitlab.com/terryp/libnerd_font/clients/go": null,
+ "gitlab.nuclearinstruments.eu/public-repo/dt5800/dt5800-sdk/sdk/go": null,
+ "go.hasen.dev/shirei/behavior_test": null,
+ "go.minekube.com/geyserlite": null,
+ "metal3d.org/purego/gtk4": null,
+ "tractor.dev/toolkit-go/desktop": null
+}

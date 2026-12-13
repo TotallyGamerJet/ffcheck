@@ -5,6 +5,7 @@
 //	ffeval rq1 -suite DIR -out DIR                   run the tools and label programs
 //	ffeval rq2 -out DIR                              run the benchmark rounds
 //	ffeval rq2stats -data DIR                        compare configurations
+//	ffeval corpusstats -data DIR                     corpus precision and analysis time
 //	ffeval corpus -out DIR -ffcheck BIN              sample and analyze the corpus
 //	ffeval stats -data DIR                           compute the statistics
 package main
@@ -37,6 +38,8 @@ func main() {
 		err = cmdCorpus(os.Args[2:])
 	case "rq2stats":
 		err = cmdRQ2Stats(os.Args[2:])
+	case "corpusstats":
+		err = cmdCorpusStats(os.Args[2:])
 	default:
 		usage()
 	}

@@ -1,0 +1,10 @@
+corpus modules analyzed: 100
+distinct findings: 41 in 9 modules (10 Confirmed, 0 Unconfirmed, 31 Refuted)
+modules with a Confirmed finding: 3
+precision lower bound 0.244 [0.138, 0.393]
+precision upper bound 0.244 [0.138, 0.393]
+
+analysis time (s): ffcheck median 0.538, go vet median 0.170
+ratio of medians 3.17 [bootstrap 95% 2.69, 3.68]
+median per-module ratio 3.43; modules over 2x: 80 of 100
+NFR2 analysis time (ratio of medians <= about 2): false

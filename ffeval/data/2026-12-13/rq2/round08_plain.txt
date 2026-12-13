@@ -1,0 +1,18 @@
+-test.shuffle 1228624263
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkCgo/sig=scalar-10 	49158332	        24.43 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10 	42325242	        29.08 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10 	25517504	        47.41 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10         	20183388	        59.78 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPurego/sig=scalar-10        	 5336283	       224.9 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10        	 5671231	       211.6 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10        	 6354606	       189.7 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10      	 3007206	       399.0 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPassthrough/sig=scalar-10   	 5359520	       224.2 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10   	 5666768	       211.7 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10   	 6348300	       189.9 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10 	 3016701	       398.3 ns/op	     104 B/op	       6 allocs/op
+PASS

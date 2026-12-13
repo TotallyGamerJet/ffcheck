@@ -1,0 +1,11 @@
+seed 690 rounds 10 benchtime 1s
+round 1 order [checker plain] shuffle 620671406
+round 2 order [plain checker] shuffle 367700106
+round 3 order [plain checker] shuffle 1399306299
+round 4 order [plain checker] shuffle 682418934
+round 5 order [plain checker] shuffle 277067238
+round 6 order [checker plain] shuffle 1399863573
+round 7 order [plain checker] shuffle 173806374
+round 8 order [checker plain] shuffle 1228624263
+round 9 order [plain checker] shuffle 478587963
+round 10 order [plain checker] shuffle 2083243610

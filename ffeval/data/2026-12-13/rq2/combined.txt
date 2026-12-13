@@ -1,0 +1,280 @@
+-test.shuffle 620671406
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2465614	       472.9 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2535588	       473.8 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2838418	       423.3 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1792832	       669.0 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 620671406
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPurego/sig=scalar-10         	 5036094	       224.0 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10         	 5720703	       210.0 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10         	 6360104	       189.8 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10       	 3092304	       388.5 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPassthrough/sig=scalar-10    	 5468012	       220.3 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10    	 5731906	       210.5 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10    	 6356700	       189.6 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10  	 3100466	       387.5 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10            	49446898	        24.13 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10            	42170798	        28.67 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10            	25682503	        46.77 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10          	20292507	        58.83 ns/op	       0 B/op	       0 allocs/op
+PASS
+-test.shuffle 367700106
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2601168	       465.1 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2521646	       476.0 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2828200	       424.1 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1785952	       670.5 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 367700106
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPassthrough/sig=scalar-10         	 5398473	       221.7 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10         	 5798031	       207.9 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10         	 6378981	       188.9 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10       	 3089247	       388.1 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPurego/sig=scalar-10              	 5359999	       222.4 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10              	 5769766	       209.3 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10              	 6306570	       190.3 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10            	 3063841	       389.5 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10                 	49879113	        24.30 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10                 	41827209	        28.59 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10                 	25533816	        46.86 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10               	20490768	        58.68 ns/op	       0 B/op	       0 allocs/op
+PASS
+-test.shuffle 1399306299
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2610771	       458.1 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2541766	       473.4 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2848770	       421.1 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1801278	       666.6 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 1399306299
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkCgo/sig=scalar-10 	49267656	        24.19 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10 	42047478	        28.63 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10 	25500445	        46.86 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10         	20472560	        58.92 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPassthrough/sig=scalar-10   	 5380006	       225.4 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10   	 5763670	       208.6 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10   	 6262705	       190.5 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10 	 3059967	       387.6 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPurego/sig=scalar-10        	 5303148	       226.2 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10        	 5765608	       209.5 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10        	 6323262	       191.0 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10      	 3098806	       388.6 ns/op	     104 B/op	       6 allocs/op
+PASS
+-test.shuffle 682418934
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2621523	       457.2 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2531740	       476.3 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2853043	       421.7 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1793517	       671.2 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 682418934
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPurego/sig=scalar-10         	 5406963	       220.3 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10         	 5767100	       209.9 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10         	 6386521	       186.6 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10       	 3067706	       391.5 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10            	48756373	        24.32 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10            	41778001	        28.61 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10            	25551145	        46.85 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10          	20380578	        58.85 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPassthrough/sig=scalar-10    	 5427778	       221.5 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10    	 5761992	       208.1 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10    	 6259898	       187.4 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10  	 3064648	       391.3 ns/op	     104 B/op	       6 allocs/op
+PASS
+-test.shuffle 277067238
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2560719	       468.9 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2545212	       473.1 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2802001	       427.5 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1792066	       669.8 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 277067238
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPassthrough/sig=scalar-10         	 5323489	       222.3 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10         	 5735164	       208.5 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10         	 6277772	       189.4 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10       	 3106287	       388.6 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPurego/sig=scalar-10              	 5468121	       220.2 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10              	 5047287	       223.7 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10              	 6178755	       202.5 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10            	 3037648	       395.7 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10                 	48662210	        24.72 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10                 	42049749	        29.31 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10                 	24471129	        48.84 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10               	19551709	        59.99 ns/op	       0 B/op	       0 allocs/op
+PASS
+-test.shuffle 1399863573
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2571007	       467.5 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2497429	       481.6 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2757474	       435.7 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1784792	       670.6 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 1399863573
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPassthrough/sig=scalar-10         	 5343283	       222.7 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10         	 5725414	       209.7 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10         	 6394944	       188.4 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10       	 3043066	       395.1 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPurego/sig=scalar-10              	 5328079	       223.1 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10              	 5657065	       211.1 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10              	 6339978	       189.6 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10            	 3031927	       396.1 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10                 	48719259	        24.52 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10                 	41274109	        28.94 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10                 	25010332	        47.79 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10               	20150851	        59.58 ns/op	       0 B/op	       0 allocs/op
+PASS
+-test.shuffle 173806374
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2581164	       463.4 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2471221	       484.5 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2829628	       422.6 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1768306	       679.9 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 173806374
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPurego/sig=scalar-10         	 5298589	       226.4 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10         	 5578192	       214.5 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10         	 6277862	       191.4 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10       	 3056785	       394.2 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPassthrough/sig=scalar-10    	 5325230	       226.1 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10    	 5604747	       214.4 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10    	 6267040	       191.0 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10  	 3081052	       394.0 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10            	48735169	        24.47 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10            	41191934	        28.95 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10            	25207568	        47.43 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10          	19863520	        59.56 ns/op	       0 B/op	       0 allocs/op
+PASS
+-test.shuffle 1228624263
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2582574	       463.5 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2479554	       483.8 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2782724	       429.7 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1767726	       679.7 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 1228624263
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkCgo/sig=scalar-10 	49158332	        24.43 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10 	42325242	        29.08 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10 	25517504	        47.41 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10         	20183388	        59.78 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPurego/sig=scalar-10        	 5336283	       224.9 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10        	 5671231	       211.6 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10        	 6354606	       189.7 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10      	 3007206	       399.0 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPassthrough/sig=scalar-10   	 5359520	       224.2 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10   	 5666768	       211.7 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10   	 6348300	       189.9 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10 	 3016701	       398.3 ns/op	     104 B/op	       6 allocs/op
+PASS
+-test.shuffle 478587963
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2574204	       462.6 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2521908	       477.7 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2802522	       429.0 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1764604	       682.4 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 478587963
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPurego/sig=scalar-10         	 5326638	       225.3 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10         	 5607639	       212.9 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10         	 6366572	       189.1 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10       	 3028120	       396.9 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPassthrough/sig=scalar-10    	 5272830	       226.7 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10    	 5712902	       211.3 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10    	 6338336	       189.3 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10  	 3015748	       397.3 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10            	48575374	        24.57 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10            	41605269	        29.12 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10            	24941456	        47.73 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10          	19938522	        59.92 ns/op	       0 B/op	       0 allocs/op
+PASS
+-test.shuffle 2083243610
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkChecker/sig=scalar-10         	 2564210	       469.1 ns/op	     168 B/op	       9 allocs/op
+BenchmarkChecker/sig=buffer-10         	 2510034	       480.3 ns/op	     152 B/op	       7 allocs/op
+BenchmarkChecker/sig=struct-10         	 2836498	       423.8 ns/op	      88 B/op	       5 allocs/op
+BenchmarkChecker/sig=callback-10       	 1759947	       685.3 ns/op	     200 B/op	      11 allocs/op
+PASS
+-test.shuffle 2083243610
+goos: darwin
+goarch: arm64
+pkg: ffcheck/ffeval/bench
+cpu: Apple M1 Max
+BenchmarkPurego/sig=scalar-10         	 5360005	       223.7 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPurego/sig=buffer-10         	 5622781	       213.8 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPurego/sig=struct-10         	 6341554	       189.8 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPurego/sig=callback-10       	 3007098	       399.2 ns/op	     104 B/op	       6 allocs/op
+BenchmarkPassthrough/sig=scalar-10    	 5322393	       224.2 ns/op	      72 B/op	       4 allocs/op
+BenchmarkPassthrough/sig=buffer-10    	 5651461	       214.0 ns/op	      64 B/op	       3 allocs/op
+BenchmarkPassthrough/sig=struct-10    	 6273230	       190.2 ns/op	      32 B/op	       2 allocs/op
+BenchmarkPassthrough/sig=callback-10  	 3032149	       396.2 ns/op	     104 B/op	       6 allocs/op
+BenchmarkCgo/sig=scalar-10            	47822736	        24.56 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=buffer-10            	41220115	        30.24 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=struct-10            	24930186	        47.71 ns/op	       0 B/op	       0 allocs/op
+BenchmarkCgo/sig=callback-10          	20460241	        59.60 ns/op	       0 B/op	       0 allocs/op
+PASS

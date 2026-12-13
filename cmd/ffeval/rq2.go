@@ -20,6 +20,11 @@ func cmdRQ2(args []string) error {
 	if *out == "" {
 		return fmt.Errorf("-out is required")
 	}
+	abs, err := filepath.Abs(*out)
+	if err != nil {
+		return err
+	}
+	*out = abs
 	if err := os.MkdirAll(*out, 0o755); err != nil {
 		return err
 	}
