@@ -24,7 +24,8 @@ func cmdCorpus(args []string) error {
 	fs := flag.NewFlagSet("corpus", flag.ExitOnError)
 	out := fs.String("out", "", "output directory")
 	n := fs.Int("n", 100, "modules to accept")
-	workers := fs.Int("workers", 6, "parallel module checks")
+	workers := fs.Int("workers", 6, "modules checked in parallel per batch")
+	maxGB := fs.Float64("maxgb", 40, "clear the isolated caches after a batch once they pass this size")
 	ffbin := fs.String("ffcheck", "", "ffcheck binary built from the frozen commit")
 	fs.Parse(args)
 	if *out == "" || *ffbin == "" {
@@ -35,7 +36,7 @@ func cmdCorpus(args []string) error {
 		return err
 	}
 	*out = abs
-	for _, d := range []string{"work", "modcache"} {
+	for _, d := range []string{"work", "modcache", "gocache"} {
 		if err := os.MkdirAll(filepath.Join(*out, d), 0o755); err != nil {
 			return err
 		}
@@ -61,55 +62,12 @@ func cmdCorpus(args []string) error {
 		return err
 	}
 
+	// Batches are checked in parallel, then timed serially so downloads never
+	// overlap a timing.
 	order := corpus.Shuffled(frame.Modules, CorpusSeed)
-	ch := &corpus.Checker{Work: filepath.Join(*out, "work"), ModCache: filepath.Join(*out, "modcache")}
-	results := make([]*corpus.Module, len(order))
-	done := make([]chan struct{}, len(order))
-	for i := range done {
-		done[i] = make(chan struct{})
-	}
-	next := make(chan int)
-	var wg sync.WaitGroup
-	for range *workers {
-		wg.Add(1)
-		go func() {
-			defer wg.Done()
-			for i := range next {
-				m := ch.Check(order[i])
-				results[i] = &m
-				close(done[i])
-			}
-		}()
-	}
-	accepted := 0
-	walked := 0
-	dispatched := 0
-	for walked < len(order) && accepted < *n {
-		for dispatched < len(order) && dispatched < walked+*workers*2 {
-			next <- dispatched
-			dispatched++
-		}
-		<-done[walked]
-		m := results[walked]
-		if m.Status == corpus.Included {
-			accepted++
-		}
-		fmt.Printf("%3d %-60s %-16s accepted %d\n", walked+1, m.Path, m.Status, accepted)
-		walked++
-	}
-	close(next)
-	wg.Wait()
-	walkedMods := make([]*corpus.Module, 0, walked)
-	for _, m := range results[:walked] {
-		walkedMods = append(walkedMods, m)
-	}
-	f, _ := os.Create(filepath.Join(*out, "walk.json"))
-	corpus.Save(f, walkedMods)
-	f.Close()
-	if accepted < *n {
-		fmt.Printf("frame exhausted: %d modules accepted\n", accepted)
-	}
-
+	ch := &corpus.Checker{Work: filepath.Join(*out, "work"), ModCache: filepath.Join(*out, "modcache"), GoCache: filepath.Join(*out, "gocache")}
+	keep := filepath.Join(*out, "sources")
+	os.MkdirAll(keep, 0o755)
 	rng := rand.New(rand.NewPCG(uint64(CorpusSeed), 6))
 	tf, err := os.Create(filepath.Join(*out, "timings.csv"))
 	if err != nil {
@@ -117,57 +75,118 @@ func cmdCorpus(args []string) error {
 	}
 	defer tf.Close()
 	tw := csv.NewWriter(tf)
-	tw.Write([]string{"module", "version", "target", "packages", "ffcheck_seconds", "govet_seconds", "ffcheck_findings"})
+	tw.Write([]string{"module", "version", "target", "packages", "ffcheck_seconds", "govet_seconds", "ffcheck_findings", "first"})
 	findings := map[string][]run.Warning{}
-	for _, m := range walkedMods {
-		if m.Status != corpus.Included {
-			continue
+	var walked []*corpus.Module
+	accepted := 0
+	for i := 0; i < len(order) && accepted < *n; i += *workers {
+		batch := order[i:min(i+*workers, len(order))]
+		res := make([]corpus.Module, len(batch))
+		var wg sync.WaitGroup
+		for j, path := range batch {
+			wg.Add(1)
+			go func() {
+				defer wg.Done()
+				res[j] = ch.Check(path)
+			}()
 		}
-		env := checkEnv(ch, m.Target)
-		var ffSecs, vetSecs float64
-		var ws []run.Warning
-		runFF := func() error {
-			start := time.Now()
-			cmd := exec.Command(*ffbin, append([]string{"-json"}, m.Packages...)...)
-			cmd.Env, cmd.Dir = env, m.Dir
-			o, _ := cmd.Output()
-			ffSecs = time.Since(start).Seconds()
-			var err error
-			ws, err = run.ParseAnalysisJSON("ffcheck", o)
+		wg.Wait()
+		for j := range res {
+			m := &res[j]
+			if accepted >= *n {
+				// Past the cutoff.
+				os.RemoveAll(m.Dir)
+				continue
+			}
+			walked = append(walked, m)
+			if m.Status == corpus.Included {
+				accepted++
+				ws, ffSecs, vetSecs, first, err := timeModule(ch, m, *ffbin, rng)
+				if err != nil {
+					return fmt.Errorf("%s: %v", m.Path, err)
+				}
+				findings[m.Path] = ws
+				tw.Write([]string{m.Path, m.Version, m.Target, strconv.Itoa(len(m.Packages)),
+					strconv.FormatFloat(ffSecs, 'f', 3, 64), strconv.FormatFloat(vetSecs, 'f', 3, 64), strconv.Itoa(len(ws)), first})
+				tw.Flush()
+				if len(ws) > 0 {
+					// Keep the source of modules with findings for confirmation.
+					dst := filepath.Join(keep, filepath.Base(m.Dir))
+					if err := os.Rename(m.Dir, dst); err != nil {
+						return err
+					}
+					m.Dir = dst
+				}
+			}
+			if !strings.HasPrefix(m.Dir, keep) {
+				os.RemoveAll(m.Dir)
+			}
+			fmt.Printf("%3d %-60s %-16s accepted %d\n", len(walked), m.Path, m.Status, accepted)
+		}
+		if err := saveJSON(filepath.Join(*out, "walk.json"), walked); err != nil {
 			return err
 		}
-		runVet := func() {
-			start := time.Now()
-			cmd := exec.Command("go", append([]string{"vet"}, m.Packages...)...)
-			cmd.Env, cmd.Dir = env, m.Dir
-			cmd.Run() // exit status 1 only means vet reported something
-			vetSecs = time.Since(start).Seconds()
+		if err := writeJSON(filepath.Join(*out, "findings.json"), findings); err != nil {
+			return err
 		}
-		if rng.IntN(2) == 0 {
-			if err := runFF(); err != nil {
-				return fmt.Errorf("%s: %v", m.Path, err)
-			}
-			runVet()
-		} else {
-			runVet()
-			if err := runFF(); err != nil {
-				return fmt.Errorf("%s: %v", m.Path, err)
+		if gb := ch.CacheGB(); gb > *maxGB {
+			fmt.Printf("caches at %.1f GB: clearing\n", gb)
+			if err := ch.Clear(); err != nil {
+				return err
 			}
 		}
-		findings[m.Path] = ws
-		tw.Write([]string{m.Path, m.Version, m.Target, strconv.Itoa(len(m.Packages)),
-			strconv.FormatFloat(ffSecs, 'f', 3, 64), strconv.FormatFloat(vetSecs, 'f', 3, 64), strconv.Itoa(len(ws))})
-		tw.Flush()
 	}
-	if err := writeJSON(filepath.Join(*out, "findings.json"), findings); err != nil {
+	if accepted < *n {
+		fmt.Printf("frame exhausted: %d modules accepted\n", accepted)
+	}
+	fmt.Printf("walked %d modules, accepted %d\n", len(walked), accepted)
+	if err := ch.Clear(); err != nil {
 		return err
 	}
-	fmt.Printf("walked %d modules, accepted %d\n", walked, accepted)
 	return tw.Error()
 }
 
-func checkEnv(ch *corpus.Checker, target string) []string {
-	goos, goarch, _ := strings.Cut(target, "/")
-	return append(os.Environ(), "GOMODCACHE="+ch.ModCache, "GOFLAGS=-mod=mod", "CGO_ENABLED=0",
-		"GOOS="+goos, "GOARCH="+goarch, "GOTOOLCHAIN=local", "GOWORK=off")
+// timeModule runs ffcheck and go vet on m's packages in a seeded order.
+func timeModule(ch *corpus.Checker, m *corpus.Module, ffbin string, rng *rand.Rand) ([]run.Warning, float64, float64, string, error) {
+	env := ch.Env(m.Target)
+	var ffSecs, vetSecs float64
+	var ws []run.Warning
+	runFF := func() error {
+		start := time.Now()
+		cmd := exec.Command(ffbin, append([]string{"-json"}, m.Packages...)...)
+		cmd.Env, cmd.Dir = env, m.Dir
+		o, _ := cmd.Output()
+		ffSecs = time.Since(start).Seconds()
+		var err error
+		ws, err = run.ParseAnalysisJSON("ffcheck", o)
+		return err
+	}
+	runVet := func() {
+		start := time.Now()
+		cmd := exec.Command("go", append([]string{"vet"}, m.Packages...)...)
+		cmd.Env, cmd.Dir = env, m.Dir
+		cmd.Run() // exit status 1 only means vet reported something
+		vetSecs = time.Since(start).Seconds()
+	}
+	if rng.IntN(2) == 0 {
+		if err := runFF(); err != nil {
+			return nil, 0, 0, "", err
+		}
+		runVet()
+		return ws, ffSecs, vetSecs, "ffcheck", nil
+	}
+	runVet()
+	if err := runFF(); err != nil {
+		return nil, 0, 0, "", err
+	}
+	return ws, ffSecs, vetSecs, "govet", nil
+}
+
+func saveJSON(path string, v any) error {
+	f, err := os.Create(path)
+	if err != nil {
+		return err
+	}
+	defer f.Close()
+	return corpus.Save(f, v)
 }

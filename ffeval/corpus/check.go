@@ -20,12 +20,40 @@ var puregoCall = regexp.MustCompile(`\b\w+\.(SyscallN|RegisterFunc|RegisterLibFu
 type Checker struct {
 	Work     string
 	ModCache string // isolated GOMODCACHE
+	GoCache  string // isolated GOCACHE
 }
 
-func (c *Checker) env(target string) []string {
+// Env is the environment for go commands on a module for target.
+func (c *Checker) Env(target string) []string {
 	goos, goarch, _ := strings.Cut(target, "/")
-	return append(os.Environ(), "GOMODCACHE="+c.ModCache, "GOFLAGS=-mod=mod", "CGO_ENABLED=0",
-		"GOOS="+goos, "GOARCH="+goarch, "GOTOOLCHAIN=local", "GOWORK=off")
+	return append(os.Environ(), "GOMODCACHE="+c.ModCache, "GOCACHE="+c.GoCache, "GOFLAGS=-mod=mod",
+		"CGO_ENABLED=0", "GOOS="+goos, "GOARCH="+goarch, "GOTOOLCHAIN=local", "GOWORK=off")
+}
+
+func (c *Checker) env(target string) []string { return c.Env(target) }
+
+// CacheGB is the size of the isolated module and build caches in gigabytes.
+func (c *Checker) CacheGB() float64 {
+	var total int64
+	for _, d := range []string{c.ModCache, c.GoCache} {
+		filepath.Walk(d, func(_ string, fi os.FileInfo, err error) error {
+			if err == nil && fi.Mode().IsRegular() {
+				total += fi.Size()
+			}
+			return nil
+		})
+	}
+	return float64(total) / (1 << 30)
+}
+
+// Clear empties the isolated caches.
+func (c *Checker) Clear() error {
+	cmd := exec.Command("go", "clean", "-modcache", "-cache")
+	cmd.Env, cmd.Dir = c.Env("darwin/arm64"), c.Work
+	if out, err := cmd.CombinedOutput(); err != nil {
+		return fmt.Errorf("go clean: %v: %s", err, out)
+	}
+	return nil
 }
 
 // Check downloads the latest version of path and decides whether to include it.
