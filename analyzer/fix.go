@@ -7,7 +7,7 @@ import (
 	"go/types"
 	"strconv"
 
-	"ffcheck/internal/model"
+	"github.com/TotallyGamerJet/ffcheck/internal/model"
 
 	"golang.org/x/tools/go/analysis"
 	"golang.org/x/tools/go/ast/astutil"

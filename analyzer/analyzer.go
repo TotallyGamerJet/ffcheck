@@ -7,9 +7,9 @@ import (
 	"go/types"
 	"strings"
 
-	"ffcheck/internal/model"
-	"ffcheck/internal/report"
-	"ffcheck/internal/rules"
+	"github.com/TotallyGamerJet/ffcheck/internal/model"
+	"github.com/TotallyGamerJet/ffcheck/internal/report"
+	"github.com/TotallyGamerJet/ffcheck/internal/rules"
 
 	"golang.org/x/tools/go/analysis"
 	"golang.org/x/tools/go/analysis/passes/buildssa"

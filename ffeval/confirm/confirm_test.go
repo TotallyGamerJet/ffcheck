@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"ffcheck/ffeval/run"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/run"
 )
 
 const src = `package p

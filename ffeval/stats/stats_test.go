@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"ffcheck/ffeval/run"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/run"
 )
 
 func near(a, b, tol float64) bool { return math.Abs(a-b) <= tol }

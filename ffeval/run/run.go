@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"ffcheck/ffeval/suite"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/suite"
 )
 
 // Warning is one tool warning, normalized to a file and line range.

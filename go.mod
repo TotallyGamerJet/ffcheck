@@ -1,4 +1,4 @@
-module ffcheck
+module github.com/TotallyGamerJet/ffcheck
 
 go 1.26.0
 

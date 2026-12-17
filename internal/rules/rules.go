@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"ffcheck/internal/model"
+	"github.com/TotallyGamerJet/ffcheck/internal/model"
 )
 
 // Rule is one detection rule.

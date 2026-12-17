@@ -7,7 +7,7 @@ import (
 	"slices"
 	"sort"
 
-	"ffcheck/ffeval/run"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/run"
 )
 
 // Metrics counts outcomes for one tool.

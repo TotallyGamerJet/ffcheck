@@ -7,7 +7,7 @@ import (
 	"go/token"
 	"strings"
 
-	"ffcheck/ffeval/run"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/run"
 )
 
 // Label is the outcome of confirmation.

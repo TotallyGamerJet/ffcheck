@@ -13,7 +13,7 @@ import (
 	"strconv"
 	"strings"
 
-	"ffcheck/ffeval/stats"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/stats"
 )
 
 var benchLine = regexp.MustCompile(`^Benchmark(\w+)/sig=(\w+)-\d+\s+\d+\s+([\d.]+) ns/op\s+([\d.]+) B/op\s+([\d.]+) allocs/op`)

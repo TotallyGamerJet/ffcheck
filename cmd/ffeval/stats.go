@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	"ffcheck/ffeval/run"
-	"ffcheck/ffeval/stats"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/run"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/stats"
 )
 
 var rq1Tools = []string{"ffcheck", "go vet", "gosec"}

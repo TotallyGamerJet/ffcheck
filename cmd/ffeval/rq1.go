@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strconv"
 
-	"ffcheck/ffeval/run"
-	"ffcheck/ffeval/suite"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/run"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/suite"
 )
 
 func cmdRQ1(args []string) error {

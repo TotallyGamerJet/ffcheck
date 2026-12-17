@@ -5,7 +5,7 @@ package bench
 import (
 	"testing"
 
-	"ffcheck/ffcheckrt"
+	"github.com/TotallyGamerJet/ffcheck/ffcheckrt"
 )
 
 var configs = []config{

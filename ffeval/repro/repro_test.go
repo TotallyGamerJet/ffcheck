@@ -10,7 +10,7 @@ import (
 
 	"github.com/ebitengine/purego"
 
-	"ffcheck/ffcheckrt"
+	"github.com/TotallyGamerJet/ffcheck/ffcheckrt"
 )
 
 func getpid(t *testing.T) uintptr {

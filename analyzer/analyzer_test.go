@@ -3,7 +3,7 @@ package analyzer_test
 import (
 	"testing"
 
-	"ffcheck/analyzer"
+	"github.com/TotallyGamerJet/ffcheck/analyzer"
 
 	"golang.org/x/tools/go/analysis/analysistest"
 )

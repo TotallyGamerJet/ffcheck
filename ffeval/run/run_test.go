@@ -3,7 +3,7 @@ package run
 import (
 	"testing"
 
-	"ffcheck/ffeval/suite"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/suite"
 )
 
 func TestMatchRule(t *testing.T) {

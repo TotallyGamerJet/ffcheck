@@ -4,7 +4,7 @@ import (
 	"flag"
 	"fmt"
 
-	"ffcheck/ffeval/suite"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/suite"
 )
 
 // sets returns the development, held-out, and rewritten programs.

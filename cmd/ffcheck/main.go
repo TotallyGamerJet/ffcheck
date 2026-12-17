@@ -7,8 +7,8 @@ import (
 	"os"
 	"strings"
 
-	"ffcheck/analyzer"
-	"ffcheck/internal/report"
+	"github.com/TotallyGamerJet/ffcheck/analyzer"
+	"github.com/TotallyGamerJet/ffcheck/internal/report"
 
 	"golang.org/x/tools/go/analysis"
 	"golang.org/x/tools/go/analysis/checker"

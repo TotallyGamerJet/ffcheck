@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"ffcheck/ffeval/stats"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/stats"
 )
 
 func cmdCorpusStats(args []string) error {

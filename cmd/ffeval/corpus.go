@@ -13,8 +13,8 @@ import (
 	"sync"
 	"time"
 
-	"ffcheck/ffeval/corpus"
-	"ffcheck/ffeval/run"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/corpus"
+	"github.com/TotallyGamerJet/ffcheck/ffeval/run"
 )
 
 // CorpusSeed seeds the corpus shuffle.

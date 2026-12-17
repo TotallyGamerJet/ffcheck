@@ -8,7 +8,7 @@ import (
 	"slices"
 	"strings"
 
-	"ffcheck/internal/model"
+	"github.com/TotallyGamerJet/ffcheck/internal/model"
 
 	"golang.org/x/tools/go/analysis"
 	"golang.org/x/tools/go/ssa"
