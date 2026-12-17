@@ -134,7 +134,7 @@ func (Reporter) WriteSARIF(w io.Writer, g *checker.Graph) (int, error) {
 		Schema:  "https://json.schemastore.org/sarif-2.1.0.json",
 		Version: "2.1.0",
 		Runs: []run{{
-			Tool:    tool{driver{Name: "ffcheck", InformationURI: "https://github.com/ebitengine/purego", Rules: rs}},
+			Tool:    tool{driver{Name: "ffcheck", InformationURI: "https://github.com/TotallyGamerJet/ffcheck", Rules: rs}},
 			Results: results,
 		}},
 	}

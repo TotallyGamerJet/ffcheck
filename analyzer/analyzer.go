@@ -42,7 +42,7 @@ func New(cfg Config) *analysis.Analyzer {
 	aa := &analysis.Analyzer{
 		Name:      "ffcheck",
 		Doc:       doc,
-		URL:       "https://github.com/ebitengine/purego",
+		URL:       "https://github.com/TotallyGamerJet/ffcheck",
 		Run:       a.run,
 		Requires:  []*analysis.Analyzer{buildssa.Analyzer, inspect.Analyzer},
 		FactTypes: []analysis.Fact{new(PassesToNativeFact)},
